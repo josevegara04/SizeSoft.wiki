@@ -15,3 +15,5 @@ En estos 4 sprints, se diseñará y desarrollará el módulo de mantenimiento de
 
 ### 2. Dimensiones del sistema y Requisitos no funcionales
 SizeSoft es utilizado por un estimado de 
+
+### 3. Domain Modeling
