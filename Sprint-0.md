@@ -1,6 +1,8 @@
 # Definición del Producto
 ## Sección 1
-### 1. Descripción del problema y solución
+### 1. Descripción del problema y solución de Software
+Las organizaciones que dependen de activos físicos y maquinaria, presentan dificultades para gestionar de forma eficiente sus procesos de mantenimiento, debido a la dispersión de la información, la falta de estandarización de los datos y la ausencia de un control centralizado sobre las órdenes de mantenimiento. A raíz de esto, se generan retrasos, fallas no previstas y poca trazabilidad del historial de mantenimiento de equipos.
+Como solución a esta problemática, se propone el desarrollo del módulo de mantenimiento del ERP SizeSoft; un software que permite gestionar de manera centralizada los datos, la programación de mantenimientos y las órdenes de servicio a través de una aplicación web.
 
 
 ## Sección 2
