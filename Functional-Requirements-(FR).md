@@ -1,7 +1,7 @@
-# FR01 – Spare Parts Catalog
+### FR01 – Spare Parts Catalog
 The system must manage the spare parts inventory and its relationship to equipment/assets, allowing the registration of stock levels, storage locations, costs, and minimum stock thresholds to enable control and replenishment.
 
-# FR02 – Failure and Activity Classification
+### FR02 – Failure and Activity Classification
 The system must allow parameterization of: (a) maintenance/failure causes, (b) maintenance types (preventive, corrective, predictive), and (c) standard service activities (including description and, where applicable, estimated duration/suggested resources).
 
 FR03 – Operator and Profile Management
