@@ -18,6 +18,7 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 
 
 ## Sección 2
+### Requisitos Funcionales
 
 ### Análisis de la competencia
 1. **Fracttal:**
