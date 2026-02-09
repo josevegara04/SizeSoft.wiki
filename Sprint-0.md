@@ -22,7 +22,7 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 
 ### Análisis de la competencia
 
-<img src="https://fracttal.com/wp-content/themes/fracttal/assets/img/logo.svg" width="100">
+
 
 1. **Fracttal:**
 
