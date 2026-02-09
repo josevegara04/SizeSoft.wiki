@@ -8,16 +8,49 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 ## Sección 2
 
 ### Análisis de la competencia
-Fracttal:
-Company: Fractal
-Cost:
+1. **Fracttal:**
+
+
+**Company: Fractal**
+
+**Cost:**
 - Basic Plan: From $35/user/month
 - Professional Plan: From $50/user/month
 - Enterprise Plan: Custom pricing
 - Free plan available (limited to 3 users)
 
-Description: Cloud-based CMMS platform with strong presence in Latin America. Offers work order management, preventive and predictive maintenance, asset management, inventory, and reporting. Known for its intuitive interface and robust mobile application. Includes IoT modules and predictive analysis with machine learning.
-Differentiating factor for your solution: Your project could differentiate itself through vertical customization for specific uncovered sectors, native integration with local legacy systems, more accurate prediction algorithms based on data specific to your target industry, or enhanced collaborative functionalities for distributed maintenance teams.
+**Description:** Cloud-based CMMS platform with strong presence in Latin America. Offers work order management, preventive and predictive maintenance, asset management, inventory, and reporting. Known for its intuitive interface and robust mobile application. Includes IoT modules and predictive analysis with machine learning. 
+
+
+**Differentiating factor for your solution:** Your project could differentiate itself through vertical customization for specific uncovered sectors, native integration with local legacy systems, more accurate prediction algorithms based on data specific to your target industry, or enhanced collaborative functionalities for distributed maintenance teams.
+
+2. **Fiix (by Rockwell Automation)**
+
+**Company:** Rockwell Automation
+
+**Cost:**
+
+- Starter Plan: Approximately $45/user/month
+- Professional Plan: Approximately $89/user/month
+- Enterprise Plan: Custom pricing
+
+**Description:** Cloud-based CMMS with predictive maintenance capabilities, asset management, maintenance planning, and data analytics. Strong integration with industrial automation systems.
+
+**Differentiating factor for your solution:** Could focus on a more intuitive and less complex interface, specific customization for local industries, more robust Spanish support, or an on-premise architecture for companies with cloud restrictions.
+
+3. **Maintenance Connection (by Accruent)**
+
+**Company: Accruent**
+
+**Cost:**
+
+- Approximately $70-90/user/month (varies by configuration)
+- Annual licenses available
+- Implementation and training with additional costs
+
+**Description:** Complete CMMS system with work order management modules, preventive/predictive maintenance, inventory management, purchasing, and advanced reporting. Focused on medium and large enterprises.
+
+**Differentiating factor for your solution:** Your project could stand out with a freemium model or lower initial cost, easier implementation and configuration (without external consultants), gamification to increase adoption by technicians, or specific modules for local industrial safety regulations.
 
  
 
