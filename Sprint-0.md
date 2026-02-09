@@ -7,9 +7,23 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 
 ## Sección 2
 
+### Análisis de la competencia
+Fracttal:
+Company: Fractal
+Cost:
+- Basic Plan: From $35/user/month
+- Professional Plan: From $50/user/month
+- Enterprise Plan: Custom pricing
+- Free plan available (limited to 3 users)
+
+Description: Cloud-based CMMS platform with strong presence in Latin America. Offers work order management, preventive and predictive maintenance, asset management, inventory, and reporting. Known for its intuitive interface and robust mobile application. Includes IoT modules and predictive analysis with machine learning.
+Differentiating factor for your solution: Your project could differentiate itself through vertical customization for specific uncovered sectors, native integration with local legacy systems, more accurate prediction algorithms based on data specific to your target industry, or enhanced collaborative functionalities for distributed maintenance teams.
+
+ 
+
 ## Sección 3
 
-# Diseño de la Arquitectura
+# Diseño de la arquitectura
 ### 1. Alcance
 En estos 4 sprints, se diseñará y desarrollará el módulo de mantenimiento de SizeSoft, teniendo como resultado un MVP que incluye la gestión básica de los datos maestros fundamentales (como máquinas y equipos, tipos de mantenimiento, actividades, repuestos y operarios), junto con las transacciones esenciales del proceso de mantenimiento. El alcance se enfoca en permitir registrar, consultar y actualizar la información necesaria para ejecutar el flujo principal de mantenimiento. 
 
