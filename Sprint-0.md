@@ -10,7 +10,7 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 
 | Role | Student | Email | Photo |
 |------|---------|-------|-------|
-| Project Manager | Manuel Arenas Lara | maarenasl@eafit.edu.co | 
+| Project Manager | Manuel Arenas Lara | maarenasl@eafit.edu.co | <img src="https://raw.githubusercontent.com/josevegara04/SizeSoft/master/images/manuel.jpeg" width="200" height="200">|
 | Lead Developer | Jose Benjamin Vega Ramirez | jbvegar@eafit.edu.co  |
 | Frontend Dev | Miguel Angel Montoya Areiza | mamontoy11@eafit.edu.co | <img src="https://raw.githubusercontent.com/josevegara04/SizeSoft/master/images/miguel.jpeg" width="200" height="200">|
 | Backend Dev | Samuel Santamaria | ssantamars@eafit.edu.co |
