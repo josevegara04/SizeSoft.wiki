@@ -25,3 +25,5 @@ SizeSoft es utilizado por un estimado de
 
 <img width="953" height="617" alt="image" src="https://github.com/user-attachments/assets/f883e763-4ca2-4474-85aa-c34e142d6eaf" />
 
+### 4. Architecture Diagram
+<img width="1705" height="1000" alt="image" src="https://github.com/user-attachments/assets/9b400031-c9fb-4642-aa4c-dd8947e839cd" />
