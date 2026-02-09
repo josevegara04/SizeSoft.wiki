@@ -25,5 +25,11 @@ SizeSoft es utilizado por un estimado de
 
 <img width="953" height="617" alt="image" src="https://github.com/user-attachments/assets/f883e763-4ca2-4474-85aa-c34e142d6eaf" />
 
-### 4. Architecture Diagram
+### 4. Component Description
+The maintenance module is divided in 3 main components: 
+- Frontend -> for the user interface we are going to continue developing with Angular 21. Right now, SizeSoft has their frontend hosted on GoDaddy. This is going to be decided into 4 main modules or components: Masters, Transactions, Reports and Indicators.
+- Backend -> the business logic is developed with ASP.NET and deployed in Azure. This layer is divided into 3 components: API Controllers (the one that is exposed to the frontend), business logic (the core application logic) and Data access (the one who fetches and uploads data from the data base).
+- Data Base -> develop with SQL and also deployed in Azure.
+
+### 5. Architecture Diagram
 <img width="1705" height="1000" alt="image" src="https://github.com/user-attachments/assets/9b400031-c9fb-4642-aa4c-dd8947e839cd" />
