@@ -17,3 +17,11 @@ En estos 4 sprints, se diseñará y desarrollará el módulo de mantenimiento de
 SizeSoft es utilizado por un estimado de 
 
 ### 3. Domain Modeling
+- Machine: they are the ones who receive the maintenance in every plant.
+- Plant: places where enterprises store the machines.
+- MachineParts: they are the parts that, put together, ensamble the entire machine.
+- Spares: they are the parts that the company has to replace other ones. 
+- Maintenance: the specific maintenance that a machine requires (cleaning tubes, fixing needles, replacing battery, etc).
+
+<img width="953" height="617" alt="image" src="https://github.com/user-attachments/assets/f883e763-4ca2-4474-85aa-c34e142d6eaf" />
+
