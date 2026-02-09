@@ -21,7 +21,8 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 ### Requisitos Funcionales
 
 ### Análisis de la competencia
-https://logo.clearbit.com/fracttal.com
+
+<img src="https://logo.clearbit.com/fracttal.com" width="80">
 
 1. **Fracttal:**
 
