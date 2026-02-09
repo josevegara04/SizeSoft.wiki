@@ -12,7 +12,7 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 |------|---------|-------|-------|
 | Project Manager | Manuel Arenas Lara | maarenasl@eafit.edu.co | 
 | Lead Developer | Jose Benjamin Vega Ramirez | jbvegar@eafit.edu.co  |
-| Frontend Dev | Miguel Angel Montoya Areiza | mamontoy11@eafit.edu.co | <img src="images/miguel.jpeg" width="80" height="80">|
+| Frontend Dev | Miguel Angel Montoya Areiza | mamontoy11@eafit.edu.co | <img src="[images/miguel.jpeg](https://github.com/josevegara04/SizeSoft/blob/master/images/miguel.jpeg)" width="80" height="80">|
 | Backend Dev | Samuel Santamaria | ssantamars@eafit.edu.co |
 | QA Engineer | Erick Ochoa | esochoab@eafit.edu.co |
 
