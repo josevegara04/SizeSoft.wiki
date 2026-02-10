@@ -78,7 +78,7 @@ The system must allow generating reports for: equipment asset records (asset “
 ### 2. Competitive analysis
 
 
-1. **Fracttal:**
+### 1. **Fracttal:**
 
 
 **Company: Fractal**
@@ -94,7 +94,7 @@ The system must allow generating reports for: equipment asset records (asset “
 
 **Differentiating factor for your solution:** Your project could differentiate itself through vertical customization for specific uncovered sectors, native integration with local legacy systems, more accurate prediction algorithms based on data specific to your target industry, or enhanced collaborative functionalities for distributed maintenance teams.
 
-2. **Fiix (by Rockwell Automation)**
+### 2. **Fiix (by Rockwell Automation)**
 
 **Company:** Rockwell Automation
 
@@ -108,7 +108,7 @@ The system must allow generating reports for: equipment asset records (asset “
 
 **Differentiating factor for your solution:** Could focus on a more intuitive and less complex interface, specific customization for local industries, more robust Spanish support, or an on-premise architecture for companies with cloud restrictions.
 
-3. **Maintenance Connection (by Accruent)**
+### 3. **Maintenance Connection (by Accruent)**
 
 **Company: Accruent**
 
