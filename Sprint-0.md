@@ -1,8 +1,8 @@
 # Product Definition
 ## Section 1
-### 1. Descripción del problema y solución de Software
-Las organizaciones que dependen de activos físicos y maquinaria, presentan dificultades para gestionar de forma eficiente sus procesos de mantenimiento, debido a la dispersión de la información, la falta de estandarización de los datos y la ausencia de un control centralizado sobre las órdenes de mantenimiento. A raíz de esto, se generan retrasos, fallas no previstas y poca trazabilidad del historial de mantenimiento de equipos.
-Como solución a esta problemática, se propone el desarrollo del módulo de mantenimiento del ERP SizeSoft; un software que permite gestionar de manera centralizada los datos, la programación de mantenimientos y las órdenes de servicio a través de una aplicación web.
+### 1. Problem Description and Solution
+Organizations that rely on physical assets and machinery often struggle to efficiently manage their maintenance processes due to scattered information, a lack of data standardization, and the absence of centralized control over maintenance orders. This results in delays, unforeseen failures, and poor traceability of equipment maintenance history.
+To address this problem, we propose the development of a maintenance module for the SizeSoft ERP system; a software that allows centralized management of data, maintenance scheduling, and service orders through a web application.
 
 ### 2. Team & Roles 
 
@@ -17,11 +17,19 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 | QA Engineer | Erick Ochoa | esochoab@eafit.edu.co |
 
 
-## Sección 2
-### Requisitos Funcionales
+### 3. Target audience and Context
 
-### Análisis de la competencia
 
+### 4. Interaction process description
+
+
+### 5. Glossary of terms
+
+
+## Section 2
+### 1. Functional Requirements
+
+### 2. Competitive analysis
 
 
 1. **Fracttal:**
@@ -70,13 +78,19 @@ Como solución a esta problemática, se propone el desarrollo del módulo de man
 
  
 
-## Sección 3
+## Section 3
 
-# Diseño de la arquitectura
-### 1. Alcance
-En estos 4 sprints, se diseñará y desarrollará el módulo de mantenimiento de SizeSoft, teniendo como resultado un MVP que incluye la gestión básica de los datos maestros fundamentales (como máquinas y equipos, tipos de mantenimiento, actividades, repuestos y operarios), junto con las transacciones esenciales del proceso de mantenimiento. El alcance se enfoca en permitir registrar, consultar y actualizar la información necesaria para ejecutar el flujo principal de mantenimiento. 
+### 1. Story Mapping
 
-### 2. Dimensiones del sistema y Requisitos no funcionales
+
+### 2. Backlog
+
+
+# Architectural Design
+### 1. Scope
+In these four sprints, the SizeSoft maintenance module will be designed and developed, resulting in an MVP that includes basic management of fundamental master data (such as machines and equipment, maintenance types, activities, spare parts, and operators), along with the essential transactions of the maintenance process. The scope focuses on enabling the recording, querying, and updating of the information necessary to execute the main maintenance workflow.
+
+### 2. System dimensions and non functional requirements 
 SizeSoft es utilizado por un estimado de 
 
 ### 3. Domain Modeling
@@ -96,3 +110,10 @@ The maintenance module is divided in 3 main components:
 
 ### 5. Architecture Diagram
 <img width="1705" height="1000" alt="image" src="https://github.com/user-attachments/assets/9b400031-c9fb-4642-aa4c-dd8947e839cd" />
+
+
+# Interface Desing
+### 1. Prototype
+
+
+### 2. Prototype test
