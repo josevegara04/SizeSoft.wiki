@@ -131,6 +131,7 @@ The system must allow generating reports for: equipment asset records (asset “
 
 ### 2. Backlog
 
+https://github.com/users/josevegara04/projects/3
 
 # Architectural Design
 ### 1. Scope
