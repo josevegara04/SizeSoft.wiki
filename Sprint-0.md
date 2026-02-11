@@ -224,4 +224,6 @@ The maintenance module is divided in 3 main components:
 
 ### 2. Prototype test
 
+Para probar el mockup entrar a este link: 
 
+- https://www.figma.com/make/kln8hIodw4PkjZm4Gwowy4/Interfaz-de-Gesti%C3%B3n-de-Mantenimiento--Community-?p=f&fullscreen=1
