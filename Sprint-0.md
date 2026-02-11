@@ -63,6 +63,9 @@ Access to information is controlled through permission profiles, ensuring that e
 ### 4. Interaction process description
 
 
+https://drive.google.com/file/d/1tTfMk8o1EpnfGriGA4xzZ8yYFr0maw7F/view?usp=sharing
+
+
 ### 5. Glossary of terms
 
 
