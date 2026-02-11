@@ -18,6 +18,9 @@ To address this problem, we propose the development of a maintenance module for 
 
 
 ### 3. Target audience and Context
+Context diagram
+<img width="759" height="481" alt="Context diagram drawio" src="https://github.com/user-attachments/assets/11ab7cc3-feeb-4e17-a57e-4c7f390f8ba8" />
+
 Target Audience
 
 The SizeSoft – CMMS (Computerized Maintenance Management System) is designed for organizations that require a structured and efficient way to manage industrial equipment maintenance, regardless of their size or productive sector.
