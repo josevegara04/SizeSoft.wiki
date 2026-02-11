@@ -68,6 +68,9 @@ https://drive.google.com/file/d/10h0URLGJ9KWW-FtRhR6x5GI0EaH6NqdS/view?usp=shari
 
 ### 5. Glossary of terms
 
+CMMS (Computerized Maintenance Management System): is a software system used to plan, track, execute, and analyze maintenance activities for equipment and assets, including work orders, schedules, resources, and maintenance history.
+
+
 
 ## Section 2
 ### 1. Functional Requirements
