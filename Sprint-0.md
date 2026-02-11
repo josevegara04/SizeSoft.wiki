@@ -209,7 +209,14 @@ The maintenance module is divided in 3 main components:
 
 
 # Interface Desing
-### 1. Prototype
+### 1. Mockup
+
+Desing of a visual prototipe of functionality and users app flow.
+Link: https://codepen.io/ErickochoaEAFIT/pen/wBWRQPo?editors=1000
+
+(image reference)
+
+### 2. Prototype 
 
 
 ### 2. Prototype test
