@@ -69,10 +69,20 @@ https://drive.google.com/file/d/10h0URLGJ9KWW-FtRhR6x5GI0EaH6NqdS/view?usp=shari
 ### 5. Glossary of terms
 
 CMMS (Computerized Maintenance Management System): is a software system used to plan, track, execute, and analyze maintenance activities for equipment and assets, including work orders, schedules, resources, and maintenance history.
+
+
 Preventive Maintenance: This is maintenance performed on a schedule. You act before a failure occurs, following a plan (e.g., every 3 months), to prevent future issues.
+
+
 Predictive Maintenance: This is maintenance based on condition. You use sensors or data to know exactly when a part is about to fail and replace it just in time.
+
+
 Reactive Maintenance: This is maintenance done by emergency. You act only when something has already broken or stopped working.
+
+
 Masters: These are static and reference data. It is the base information that doesn't change frequently, such as the machine inventory, the spare parts list, and the operators' directory.
+
+
 Transactions: These are dynamic and operational data. They represent the day-to-day actions, such as creating a service order, logging a completed maintenance task, or recording a plant incident.
 
 
