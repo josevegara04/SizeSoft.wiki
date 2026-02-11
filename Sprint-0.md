@@ -14,7 +14,7 @@ To address this problem, we propose the development of a maintenance module for 
 | Lead Developer | Jose Benjamin Vega Ramirez | jbvegar@eafit.edu.co | <img src="https://github.com/user-attachments/assets/3df48fb7-2c24-4c1b-a584-914cf5feb66d" width="200" height="200"> |
 | Frontend Dev | Miguel Angel Montoya Areiza | mamontoy11@eafit.edu.co | <img src="https://raw.githubusercontent.com/josevegara04/SizeSoft/master/images/miguel.jpeg" width="200" height="200">|
 | Backend Dev | Samuel Santamaria | ssantamars@eafit.edu.co |
-| QA Engineer | Erick Ochoa | esochoab@eafit.edu.co |
+| QA Engineer | Erick Ochoa | esochoab@eafit.edu.co | <img src="https://raw.githubusercontent.com/josevegara04/SizeSoft/master/images/erick.jpeg" width="200" height="200">|
 
 
 ### 3. Target audience and Context
