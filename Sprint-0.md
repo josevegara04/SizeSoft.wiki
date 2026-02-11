@@ -18,6 +18,39 @@ To address this problem, we propose the development of a maintenance module for 
 
 
 ### 3. Target audience and Context
+Target Audience
+
+The SizeSoft – CMMS (Computerized Maintenance Management System) is designed for organizations that require a structured and efficient way to manage industrial equipment maintenance, regardless of their size or productive sector.
+
+The main types of users who interact with the system are:
+
+1. Operators (internal and external)
+
+These users are responsible for executing maintenance activities on the machines.
+They interact directly with the system to:
+
+Start maintenance activities.
+
+Finish maintenance activities.
+
+Record intervention times and technical observations.
+
+Operators may be internal employees or external contractors, which allows the system to adapt to different organizational structures.
+
+2. Administrative and management users
+
+This group includes roles such as management, administration, maintenance managers, or plant supervisors.
+They mainly use the system to:
+
+Consult operational information about machines.
+
+Access maintenance reports.
+
+Receive alerts related to maintenance, costs, and machine downtime.
+
+Analyze specific machine information to support decision-making.
+
+Access to information is controlled through permission profiles, ensuring that each user can only view the data relevant to their role.
 
 
 ### 4. Interaction process description
