@@ -168,6 +168,8 @@ The system must allow generating reports for: equipment asset records (asset “
 
 ### 1. Story Mapping
 
+<img width="1630" height="948" alt="image" src="https://github.com/user-attachments/assets/6c5774ae-d8ce-4341-baa4-8f39f074660e" />
+
 
 ### 2. Backlog
 
