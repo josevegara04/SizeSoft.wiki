@@ -167,7 +167,7 @@ The system must allow generating reports for: equipment asset records (asset “
 ## Section 3
 
 ### 1. Story Mapping
-![image](images/Story-mapping-finalizado.jpg)
+
 
 ### 2. Backlog
 
