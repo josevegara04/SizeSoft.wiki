@@ -213,7 +213,7 @@ The maintenance module is divided in 3 main components:
 
 Desing of a visual prototipe of functionality and users app flow.
 Link: https://codepen.io/ErickochoaEAFIT/pen/wBWRQPo?editors=1000
-<img width="1705" height="1000" alt="image" src="https://github.com/josevegara04/SizeSoft/blob/master/images/Mockup.JPG" />
+<img width="1705" height="500" alt="image" src="https://github.com/josevegara04/SizeSoft/blob/master/images/Mockup.JPG" />
 (image reference)
 
 ### 2. Prototype 
