@@ -17,7 +17,12 @@ To address this problem, we propose the development of a maintenance module for 
 | QA Engineer | Erick Ochoa | esochoab@eafit.edu.co | <img src="https://raw.githubusercontent.com/josevegara04/SizeSoft/master/images/erick.jpeg" width="200" height="200">|
 
 
-### 3. Target audience and Context
+### 3. Target audience and Context 
+Context diagram
+
+<img width="2084" height="521" alt="DIAGRAMA DE FLUJO drawio" src="https://github.com/user-attachments/assets/6fb09b93-49fd-4f37-b0ee-6cf4b24ff9c2" />
+
+
 Target Audience
 
 The SizeSoft – CMMS (Computerized Maintenance Management System) is designed for organizations that require a structured and efficient way to manage industrial equipment maintenance, regardless of their size or productive sector.
