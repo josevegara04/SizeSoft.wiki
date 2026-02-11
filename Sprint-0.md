@@ -138,7 +138,7 @@ The system must allow generating reports for: equipment asset records (asset “
 **Description:** Cloud-based CMMS platform with strong presence in Latin America. Offers work order management, preventive and predictive maintenance, asset management, inventory, and reporting. Known for its intuitive interface and robust mobile application. Includes IoT modules and predictive analysis with machine learning. 
 
 
-**Differentiating factor for your solution:** Your project could differentiate itself through vertical customization for specific uncovered sectors, native integration with local legacy systems, more accurate prediction algorithms based on data specific to your target industry, or enhanced collaborative functionalities for distributed maintenance teams.
+**Differentiating factor for your solution:** Our project could differentiate itself through vertical customization for specific uncovered sectors, native integration with local legacy systems, more accurate prediction algorithms based on data specific to your target industry, or enhanced collaborative functionalities for distributed maintenance teams.
 
 ### 2. **Fiix (by Rockwell Automation)**
 
@@ -166,7 +166,7 @@ The system must allow generating reports for: equipment asset records (asset “
 
 **Description:** Complete CMMS system with work order management modules, preventive/predictive maintenance, inventory management, purchasing, and advanced reporting. Focused on medium and large enterprises.
 
-**Differentiating factor for your solution:** Your project could stand out with a freemium model or lower initial cost, easier implementation and configuration (without external consultants), gamification to increase adoption by technicians, or specific modules for local industrial safety regulations.
+**Differentiating factor for your solution:** Our project could stand out with a freemium model or lower initial cost, easier implementation and configuration (without external consultants), gamification to increase adoption by technicians, or specific modules for local industrial safety regulations.
 
  
 
