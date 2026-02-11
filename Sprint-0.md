@@ -209,7 +209,7 @@ The maintenance module is divided in 3 main components:
 
 
 # Interface Desing
-### 1. Mockup
+### 1. Prototype
 
 <img width="1915" height="850" alt="image" src="https://github.com/user-attachments/assets/95e15d75-92b5-4847-87da-7f1e6c050088" />
 
@@ -222,7 +222,6 @@ The maintenance module is divided in 3 main components:
 
 
 
-### 2. Prototype 
+### 2. Prototype test
 
 
-### 3. Prototype test
