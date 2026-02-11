@@ -169,6 +169,7 @@ The system must allow generating reports for: equipment asset records (asset “
 ### 1. Story Mapping
 
 <img width="1630" height="948" alt="image" src="https://github.com/user-attachments/assets/6c5774ae-d8ce-4341-baa4-8f39f074660e" />
+https://miro.com/welcomeonboard/N0lUSG1OajJUSEo0MVV1aXdUa3VwbDFxRHgzdTRUdnJFTWlUWmhZK0dFNTVTZ2Z5cGQzVi8xTHhQN3JEeDB0djlxMExzWXZVbllWWDRZK1pyUndzREhYUHNkWnl4MTUwY0tjeFMveG1lNjIvMnBEM3B2bnVLOXhQYXlmT1kzdFNNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=13922318966
 
 
 ### 2. Backlog
