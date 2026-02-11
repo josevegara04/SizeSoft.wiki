@@ -211,10 +211,16 @@ The maintenance module is divided in 3 main components:
 # Interface Desing
 ### 1. Mockup
 
-Desing of a visual prototipe of functionality and users app flow.
-Link: https://codepen.io/ErickochoaEAFIT/pen/wBWRQPo?editors=1000
-<img width="1705" height="500" alt="image" src="https://github.com/josevegara04/SizeSoft/blob/master/images/Mockup.JPG" />
-(image reference)
+<img width="1915" height="850" alt="image" src="https://github.com/user-attachments/assets/95e15d75-92b5-4847-87da-7f1e6c050088" />
+
+
+<img width="1918" height="868" alt="image" src="https://github.com/user-attachments/assets/48d54f8e-71fe-417f-abe9-6a680a5659cf" />
+
+
+<img width="1919" height="863" alt="image" src="https://github.com/user-attachments/assets/ada1c194-a032-4047-8848-660720d6b52c" />
+
+
+
 
 ### 2. Prototype 
 
