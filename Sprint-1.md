@@ -1,5 +1,5 @@
 # Master document
 ## First Section: Business description
 ## Second Section: Market analysis
-## third section: Service or product
-## thest cases
+## Third section: Service or product
+## Thest cases
