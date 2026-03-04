@@ -69,8 +69,6 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Pricing and positioning reviewed from public comparison sources and vendor materials (2025–2026).
 
----
-
 ## Limble CMMS (2026)
 
 - **Plan Cost:**  
@@ -91,8 +89,6 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Pricing and plan tiers verified via vendor website and comparison portals (2025–2026).
 
----
-
 ## UpKeep (2026)
 
 - **Plan Cost:**  
@@ -109,8 +105,6 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 
 - **Information Validity:**  
   Publicly available pricing comparisons and vendor information (2025–2026).
-
----
 
 ## Fiix CMMS (2026)
 
@@ -129,8 +123,6 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Pricing and features reviewed from official vendor documentation and market comparisons (2025–2026).
 
----
-
 ## IBM Maximo Application Suite (EAM) (2026)
 
 - **Plan Cost:**  
@@ -147,8 +139,6 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 
 - **Information Validity:**  
   Enterprise pricing estimates and positioning reviewed via IBM documentation and industry sources (2025–2026).
-
----
 
 ## Fracttal One (2026)
 
@@ -187,8 +177,6 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 
 - **Information Validity:**  
   Vendor website and local market positioning reviewed (2025–2026).
-
----
 
 ## EasyMaint (2026 – International with Regional Presence)
 
@@ -275,8 +263,6 @@ For the SizeSoft Maintenance Module, the primary target segment is:
 - Difficulty tracking spare part consumption.
 - No centralized maintenance KPIs (MTBF, MTTR).
 - Lack of visibility between production and maintenance teams.
-
----
 
 # Strategic Implications for SizeSoft
 
