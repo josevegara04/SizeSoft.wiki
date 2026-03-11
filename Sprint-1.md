@@ -280,4 +280,123 @@ Based on segmentation and customer analysis:
   - Localized support for Colombian industrial SMEs
 
 ## Third section: Service or product
+# Section 3 – Product or Service
+
+## Product / Service Description
+
+The **SizeSoft Maintenance Module** is a new component of the SizeSoft ERP ecosystem designed to help industrial and manufacturing companies manage the maintenance of their machines and production assets in a structured and centralized way.
+
+The module follows the same architectural logic used across the SizeSoft ERP platform, which is based on two core components: **Master Data** and **Transactions**. This ensures consistency with existing modules such as Production, Inventory, and Reports, allowing companies to integrate maintenance processes directly into their operational workflows.
+
+### Core Functionalities
+
+The Maintenance Module provides the following capabilities:
+
+**1. Machine Technical Records**
+- Centralized machine technical sheets.
+- Storage of specifications such as model, manufacturer, location, and operational characteristics.
+- Historical tracking of machine information.
+
+**2. Vulnerable Machine Parts Management**
+- Identification of critical machine components that are prone to failure.
+- Association between machines and their vulnerable parts.
+- Support for maintenance planning based on component lifecycle.
+
+**3. Spare Parts Management**
+- Registration and traceability of spare parts used in maintenance.
+- Integration with the ERP **Inventory module** to track stock levels and movements.
+- Monitoring of spare part consumption and availability.
+
+**4. Maintenance and Failure Causes**
+- Standardized catalog of maintenance and failure causes.
+- Ability to record the reason behind maintenance activities or machine failures.
+- Support for future root-cause analysis and operational improvements.
+
+**5. Preventive Maintenance Planning Support**
+- Basic structure to support the scheduling of preventive maintenance activities.
+- Recording of maintenance events and related machine interventions.
+- Foundation for future advanced features such as automated maintenance schedules.
+
+### Integration with Existing ERP Modules
+
+One of the key strengths of the Maintenance Module is its ability to integrate naturally with other components of the SizeSoft ERP system:
+
+- **Production Module:**  
+  Uses machine, plant, and operational data to connect maintenance activities with production processes.
+
+- **Inventory Module:**  
+  Tracks spare parts used during maintenance and updates stock levels automatically.
+
+- **Reports Module:**  
+  Enables the generation of maintenance performance indicators and operational analytics.
+
+- **General Module:**  
+  Manages users, permissions, and configuration parameters related to maintenance operations.
+
+Through this integration, the Maintenance Module ensures that maintenance data is not isolated but instead becomes part of the company’s overall operational information system.
+
+### How the Product Solves Customer Problems
+
+Many industrial companies—especially small and medium-sized enterprises—still manage maintenance information using **Excel spreadsheets, paper records, or disconnected tools**. This often leads to:
+
+- Incomplete maintenance records
+- Poor traceability of machine history
+- Difficulty planning preventive maintenance
+- Lack of visibility into spare parts consumption
+- Unexpected machine downtime
+
+The SizeSoft Maintenance Module addresses these issues by **centralizing maintenance information within the ERP**, allowing companies to:
+
+- Maintain structured records of machines and their components.
+- Track spare parts usage and availability.
+- Document maintenance events and failure causes.
+- Improve planning of preventive maintenance activities.
+- Connect maintenance data with production and inventory operations.
+
+By integrating maintenance management into the ERP environment, companies can improve operational visibility and reduce the risks associated with unplanned equipment downtime.
+
+---
+
+# Value Proposition
+
+The **SizeSoft Maintenance Module** delivers value by providing an integrated, scalable, and cost-effective maintenance management solution for industrial companies that already rely on ERP systems for their core operations.
+
+### Key Benefits for Clients
+
+**1. Centralized Maintenance Information**
+
+All maintenance-related data—machines, spare parts, maintenance history, and failure causes—is stored in a single system, eliminating fragmented information across spreadsheets and documents.
+
+**2. ERP-Level Integration**
+
+Unlike standalone CMMS solutions, the module is directly integrated with the SizeSoft ERP ecosystem. This allows maintenance operations to interact seamlessly with production processes, inventory management, and reporting systems.
+
+**3. Improved Operational Visibility**
+
+Companies gain better insight into the condition and performance of their machines through structured maintenance records and historical tracking.
+
+**4. Support for Preventive Maintenance**
+
+The module enables organizations to move from reactive maintenance practices toward preventive maintenance strategies, helping reduce machine downtime and unexpected failures.
+
+**5. Cost Efficiency for Industrial SMEs**
+
+Large enterprise solutions such as EAM systems can be complex and expensive. The SizeSoft Maintenance Module offers a simpler, ERP-integrated alternative tailored for **small and medium-sized industrial companies**.
+
+**6. Scalable Future Growth**
+
+The module provides a foundation for future enhancements such as:
+
+- Automated preventive maintenance scheduling  
+- Maintenance work orders  
+- Machine downtime tracking  
+- Maintenance KPIs (MTBF, MTTR)  
+- Predictive maintenance based on historical data  
+
+### Strategic Value
+
+For SizeSoft, the Maintenance Module expands the ERP product portfolio and creates new opportunities for upselling to existing clients.
+
+For client companies, it represents a practical step toward **digitizing maintenance operations**, improving machine reliability, and strengthening operational control across the organization.
+
 ## Thest cases
