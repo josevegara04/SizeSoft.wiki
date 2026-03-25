@@ -35,3 +35,9 @@ Adopting these standards allows all team members to maintain consistency across 
 * Primary same as columns
 * Foreign keys → <entity>_id
 > Example: machine_id
+
+
+# Static Code Analysis
+The project uses Sonarqube as the primary static code analysis tool to ensure code quality, maintainability, and adherence to best practices.
+
+SonarQube was deployed using Docker, and the analysis is executed through a separate container running SonarScanner CLI. This setup guarantees an isolated and consistent environment across different development machines.
