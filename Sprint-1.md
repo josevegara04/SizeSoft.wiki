@@ -47,11 +47,11 @@ In addition, the Maintenance Module supports a clear long-term evolution path fo
 
 The value proposition is clear for both SizeSoft and its clients. For SizeSoft, the module creates a new product to sell, increases upselling opportunities, and strengthens the ERP ecosystem. For client companies, it centralizes maintenance information, improves spare parts and machine traceability, supports preventive planning, and helps reduce downtime through better maintenance organization.
 
-## Second Section: Market analysis
+# Second Section: Market analysis
 
-# International Competition
+## International Competition
 
-## MaintainX (2026)
+### MaintainX (2026)
 
 - **Plan Cost:**  
   Approximately $0 – $85 USD per user/month depending on tier (Free, Essential ~$16, Premium ~$49, Enterprise ~$85).
@@ -68,7 +68,7 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Pricing and positioning reviewed from public comparison sources and vendor materials (2025–2026).
 
-## Limble CMMS (2026)
+### Limble CMMS (2026)
 
 - **Plan Cost:**  
   - Free version (limited functionality)  
@@ -88,7 +88,7 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Pricing and plan tiers verified via vendor website and comparison portals (2025–2026).
 
-## UpKeep (2026)
+### UpKeep (2026)
 
 - **Plan Cost:**  
   Estimated $20 – $75+ USD per user/month depending on plan features.
@@ -105,7 +105,7 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Publicly available pricing comparisons and vendor information (2025–2026).
 
-## Fiix CMMS (2026)
+### Fiix CMMS (2026)
 
 - **Plan Cost:**  
   Starting at approximately $45 USD/user/month (basic plan), with higher tiers for advanced features.
@@ -122,7 +122,7 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Pricing and features reviewed from official vendor documentation and market comparisons (2025–2026).
 
-## IBM Maximo Application Suite (EAM) (2026)
+### IBM Maximo Application Suite (EAM) (2026)
 
 - **Plan Cost:**  
   Enterprise-level pricing. Estimated starting point around $40,000 USD annually depending on modules and scale (custom pricing model).
@@ -139,7 +139,7 @@ The value proposition is clear for both SizeSoft and its clients. For SizeSoft, 
 - **Information Validity:**  
   Enterprise pricing estimates and positioning reviewed via IBM documentation and industry sources (2025–2026).
 
-## Fracttal One (2026)
+### Fracttal One (2026)
 
 - **Plan Cost:**  
   Tiered pricing model, approximately $85 – $2,995 USD/month depending on features and scale. Includes limited free entry-level option.
