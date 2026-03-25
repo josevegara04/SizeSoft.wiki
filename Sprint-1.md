@@ -399,4 +399,9 @@ For SizeSoft, the Maintenance Module expands the ERP product portfolio and creat
 
 For client companies, it represents a practical step toward **digitizing maintenance operations**, improving machine reliability, and strengthening operational control across the organization.
 
-## Thest cases
+# Test Cases
+## Test Cases
+- Every issue in this sprint has been made with their respective acceptance criteria, to ensure the quality and good behaviour of each feature. With this in mind, each acceptance criteria has to be validated with one or more test cases. So, for this sprint, each issue has been updated with their own test cases. Link for the project backlog: https://github.com/users/josevegara04/projects/3/views/1
+
+## Test execution and bugs report
+- The designed test cases have not been executed, because these features are still in developing fase and do not count with the complete implementation.
