@@ -1,5 +1,4 @@
 # Master document
-## First Section: Business description
 ## First Section: Business Description
 
 SizeSoft is a software company that develops and sells modular ERP solutions for businesses. Its ERP platform is designed to help companies manage their core operations through integrated modules, and it currently includes modules such as **Administrative, Accounting, POS, Production, Inventory, General, and Reports**.
