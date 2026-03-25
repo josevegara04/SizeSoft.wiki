@@ -390,3 +390,115 @@ For client companies, it represents a practical step toward **digitizing mainten
 
 ## Test execution and bugs report
 - The designed test cases have not been executed, because these features are still in developing fase and do not count with the complete implementation.
+
+# References
+
+## ERP and Maintenance Management Concepts
+
+1. IBM. (2025). *What is Enterprise Asset Management (EAM)?*  
+   https://www.ibm.com/topics/enterprise-asset-management  
+
+2. IBM. (2025). *IBM Maximo Application Suite overview*  
+   https://www.ibm.com/products/maximo  
+
+3. Oracle. (2024). *What is ERP (Enterprise Resource Planning)?*  
+   https://www.oracle.com/erp/what-is-erp/  
+
+4. Microsoft. (2024). *What is ERP?*  
+   https://dynamics.microsoft.com/en-us/erp/what-is-erp/  
+
+5. Investopedia. (2024). *Enterprise Resource Planning (ERP)*  
+   https://www.investopedia.com/terms/e/erp.asp  
+
+---
+
+## CMMS and Maintenance Software Market
+
+6. Gartner. (2024). *Market Guide for Enterprise Asset Management Software*  
+
+7. Capterra. (2025). *CMMS Software Reviews and Pricing Comparison*  
+   https://www.capterra.com/cmms-software/  
+
+8. Software Advice. (2025). *CMMS Pricing Guide*  
+   https://www.softwareadvice.com/cmms/pricing/  
+
+---
+
+## Competitor Software
+
+### MaintainX
+
+9. MaintainX. (2026). *Official Website*  
+   https://www.getmaintainx.com/
+
+10. MaintainX. (2025). *Pricing Plans*  
+   https://www.getmaintainx.com/pricing/
+
+---
+
+### Limble CMMS
+
+11. Limble CMMS. (2026). *Official Website*  
+   https://limblecmms.com/
+
+12. Limble CMMS. (2025). *CMMS Software Cost Guide*  
+   https://limblecmms.com/blog/cmms-software-cost/
+
+---
+
+### UpKeep
+
+13. UpKeep. (2026). *Official Website*  
+   https://www.onupkeep.com/
+
+14. UpKeep. (2025). *Pricing Information*  
+   https://www.onupkeep.com/pricing/
+
+---
+
+### Fiix CMMS
+
+15. Fiix. (2026). *Official Website*  
+   https://www.fiixsoftware.com/
+
+16. Rockwell Automation. (2025). *Fiix CMMS Overview*  
+   https://www.rockwellautomation.com/
+
+---
+
+### IBM Maximo
+
+17. IBM. (2026). *Maximo Application Suite Pricing*  
+   https://www.ibm.com/products/maximo/pricing
+
+18. Capterra. (2025). *IBM Maximo Reviews*  
+   https://www.capterra.com/software/85104/ibm-maximo/
+
+---
+
+### Fracttal One
+
+19. Fracttal. (2026). *Official Website*  
+   https://www.fracttal.com/
+
+20. SoftwareSuggest. (2025). *Fracttal Pricing Overview*  
+   https://www.softwaresuggest.com/fracttal
+
+---
+
+### Mántum CMMS (Colombia)
+
+21. Mántum. (2026). *Official Website*  
+   https://mantum.com.co/
+
+22. Mántum. (2025). *CMMS and IoT Solutions*  
+   https://mantum.com.co/soluciones/
+
+---
+
+### EasyMaint
+
+23. EasyMaint. (2026). *Official Website*  
+   https://www.easymaint.net/
+
+---
