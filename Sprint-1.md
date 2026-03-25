@@ -318,9 +318,6 @@ One of the key strengths of the Maintenance Module is its ability to integrate n
 - **Reports Module:**  
   Enables the generation of maintenance performance indicators and operational analytics.
 
-- **General Module:**  
-  Manages users, permissions, and configuration parameters related to maintenance operations.
-
 Through this integration, the Maintenance Module ensures that maintenance data is not isolated but instead becomes part of the company’s overall operational information system.
 
 ### How the Product Solves Customer Problems
