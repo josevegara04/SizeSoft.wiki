@@ -33,19 +33,8 @@ The proposed module is also designed to integrate naturally with existing SizeSo
 - **General** (to manage users, permissions, and system parameters).
 
 ### Mission and Vision
-SizeSoft’s mission is to provide companies with flexible and scalable ERP solutions through integrated modules that improve operational control, efficiency, and decision-making according to each client’s needs and size.
-
-Its vision is to continue expanding its ERP platform with specialized modules that solve real business problems and make the system more complete, competitive, and valuable for clients in different industries.
-
-This long-term direction is consistent with the proposed Maintenance Module because the new module:
-- follows the same modular ERP logic already used by SizeSoft,
-- can be structured using the same **Master Data + Transactions** approach,
-- integrates with modules that clients already use (especially Production and Inventory), and
-- expands the ERP portfolio with a high-value solution for industrial operations.
-
-In addition, the Maintenance Module supports a clear long-term evolution path for both SizeSoft and its clients. In future phases, the module can grow into a more advanced solution with features such as preventive maintenance scheduling, work orders, maintenance history, downtime tracking, KPIs (such as MTBF and MTTR), alerts, and even predictive maintenance supported by historical data and machine learning.
-
-The value proposition is clear for both SizeSoft and its clients. For SizeSoft, the module creates a new product to sell, increases upselling opportunities, and strengthens the ERP ecosystem. For client companies, it centralizes maintenance information, improves spare parts and machine traceability, supports preventive planning, and helps reduce downtime through better maintenance organization.
+- Mission: To design, develop, and commercialize ERP software that enables companies to manage both their administrative and operational processes, facilitating agile and timely decision-making.
+- Vision: To become a nationally recognized company as one of the best software providers, serving micro, small, and medium-sized enterprises across various economic sectors.
 
 # Second Section: Market analysis
 
