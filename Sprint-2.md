@@ -12,6 +12,14 @@
 | Deployment / Ops | Service / Month |
 | **TOTAL** |  |  |  | **25,000,000 COP** |
 
-| Fixed Cost |
-| Category | Monthly Value |
-|------|------|
+## Fixed Cost
+| Item | Monthly Value (COP) |
+|------|---------------------:|
+| Cloud Hosting / Servers | 1,500,000 |
+| Technical Support / Customer Service | 3,000,000 |
+| Maintenance & Updates Team | 6,000,000 |
+| Administrative / Accounting Costs | 1,500,000 |
+| Marketing / Digital Advertising | 2,000,000 |
+| Office / Internet / Utilities | 1,000,000 |
+| Software Tools & Licenses | 1,500,000 |
+| **TOTAL FIXED COSTS** | **16,500,000 COP** |
