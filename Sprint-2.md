@@ -294,3 +294,199 @@ This RACI matrix defines the level of involvement of project members in risk man
 - **I (Informed):** Kept updated on progress  
 
 ---
+
+# Testing Strategy
+
+Defines the **Usability Testing Protocol (planning only)** and the **Automated Testing Strategy** for the Maintenance Module within the SizeSoft ERP ecosystem.
+
+---
+
+## 1. Usability Testing Protocol (Sprint 3 Planning)
+
+### 1.1 Objective
+
+To evaluate how easily end users (maintenance technicians, supervisors, and administrators) can interact with the Maintenance Module to perform real operational tasks.
+
+---
+
+### 1.2 Target Users
+
+- Maintenance technicians
+- Production supervisors
+- Administrative staff
+
+---
+
+### 1.3 Test Tasks
+
+The following tasks represent real user goals within the system:
+
+- Register a new machine (technical data sheet)
+- Define vulnerable parts of a machine
+- Register spare parts associated with a machine
+- Record a maintenance event (failure or preventive)
+- Consult maintenance history of a machine
+- Verify spare part availability (integration with Inventory)
+- Schedule a preventive maintenance activity
+
+---
+
+### 1.4 Hypotheses
+
+- Users will be able to register a machine without external assistance.
+- Users will correctly associate spare parts with machines.
+- Users will complete maintenance records without confusion.
+- Users will understand the relationship between maintenance and inventory data.
+- Preventive maintenance scheduling will be intuitive for supervisors.
+
+---
+
+### 1.5 Research Questions
+
+- Are users able to complete tasks without guidance?
+- Do users understand the difference between master data and transactions?
+- Is the navigation between modules (Maintenance ↔ Inventory) clear?
+- Do users make critical errors during task execution?
+- Is the system perceived as efficient and easy to use?
+
+---
+
+### 1.6 Evaluation Metrics
+
+- Task completion rate (%)
+- Time on task (seconds/minutes)
+- Error rate (number of mistakes per task)
+- User satisfaction (scale 1–5)
+- Number of assists required
+
+---
+
+## 2. Automated Testing Strategy
+
+### 2.1 Objective
+
+Ensure the quality, reliability, and correctness of the Maintenance Module through automated tests aligned with system functionalities and user stories.
+
+---
+
+### 2.2 Testing Principles
+
+- Each functionality must have **at least two automated tests**:
+  - ✅ Happy path
+  - ⚠️ Alternative or edge case
+- Tests must align with acceptance criteria.
+- Automated tests complement (not replace) usability testing.
+
+---
+
+### 2.3 Testing Coverage by Functionality
+
+#### 2.3.1 Machine Registration (Master Data)
+
+- **Test Type:** Unit + Integration
+- **Justification:**  
+  Unit tests validate field validation logic. Integration tests ensure correct persistence in the database.
+
+---
+
+#### 2.3.2 Vulnerable Parts Management
+
+- **Test Type:** Unit + Scenario
+- **Justification:**  
+  Unit tests validate business rules. Scenario tests validate correct association between machines and parts.
+
+---
+
+#### 2.3.3 Spare Parts Management (Integration with Inventory)
+
+- **Test Type:** Integration + E2E
+- **Justification:**  
+  Requires validation of communication between Maintenance and Inventory modules and full workflow validation.
+
+---
+
+#### 2.3.4 Maintenance Record (Transactions)
+
+- **Test Type:** Scenario + E2E
+- **Justification:**  
+  Validates real workflows such as failure logging and preventive maintenance execution.
+
+---
+
+#### 2.3.5 Maintenance History Query
+
+- **Test Type:** Unit + Golden Test
+- **Justification:**  
+  Ensures consistent data retrieval and correctness of historical records.
+
+---
+
+#### 2.3.6 Preventive Maintenance Scheduling
+
+- **Test Type:** Scenario + Performance
+- **Justification:**  
+  Scenario tests validate scheduling logic. Performance tests ensure scalability when handling multiple machines.
+
+---
+
+### 2.4 Example Test Cases
+
+#### Example: Machine Registration
+
+- ✅ Happy Path:
+  - Input valid machine data → machine is successfully stored
+
+- ⚠️ Alternative Path:
+  - Missing required field → system returns validation error
+
+---
+
+#### Example: Spare Parts Integration
+
+- ✅ Happy Path:
+  - Spare part exists in inventory → correctly linked to machine
+
+- ⚠️ Alternative Path:
+  - Spare part not available → system shows error or warning
+
+---
+
+#### Example: Maintenance Record
+
+- ✅ Happy Path:
+  - Maintenance record created successfully
+
+- ⚠️ Alternative Path:
+  - Invalid cause or missing data → rejected by system
+
+---
+
+### 2.5 Tools (Suggested)
+
+- Backend: Jest / PyTest / Google Test (depending on stack)
+- Integration: Postman / Supertest
+- E2E: Cypress / Playwright
+- Performance: k6 / JMeter
+
+---
+
+### 2.6 Alignment with ERP Architecture
+
+The testing strategy follows the ERP modular architecture:
+
+- Master Data → Unit + Integration tests
+- Transactions → Scenario + E2E tests
+- Cross-module features → Integration + E2E
+
+This ensures consistency with the SizeSoft ERP design philosophy.
+
+---
+
+## 3. Conclusion
+
+This testing strategy ensures:
+
+- High-quality software delivery
+- Alignment with real user workflows
+- Strong validation of both logic and usability
+- Scalability for future ERP modules
