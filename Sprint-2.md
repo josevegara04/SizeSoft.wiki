@@ -9,4 +9,4 @@
 | Transportation / Meetings / Client Visits | Trip / Month | 200,000 | 5 | 1,000,000 |
 | Intellectual Property Registration | Service | 1,500,000 | 1 | 1,500,000 |
 | Advertising / Promotion / Demo Materials | Campaign | 1,000,000 | 1 | 1,000,000 |
-| **TOTAL** |  |  |  | **37,500,000 COP** |
+| **TOTAL** |  |  |  | **25,000,000 COP** |
