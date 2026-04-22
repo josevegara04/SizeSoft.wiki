@@ -203,3 +203,97 @@ Estimated:
 
 - **50,000 COP/client**
 
+# Risks
+
+This section identifies the main risks associated with the **development, deployment, and operation** of the **SizeSoft Maintenance Module**, evaluates their probability and impact, and defines responsibilities for risk management.
+
+---
+
+# Risk Inventory
+
+| Code | Risk | Description |
+|------|------|-------------|
+| R1 | Server Failure | Unexpected downtime of the cloud server or database service affecting system availability. |
+| R2 | Integration Failure | Problems integrating the Maintenance Module with existing ERP modules such as Inventory or Production. |
+| R3 | Delays in Development | Project delays caused by underestimated tasks, technical issues, or lack of coordination. |
+| R4 | Loss of Data | Loss or corruption of maintenance records due to software bugs or infrastructure failure. |
+| R5 | Security Breach | Unauthorized access, data leaks, or cyberattacks affecting sensitive company information. |
+| R6 | Low User Adoption | Clients or internal users resist adopting the module due to complexity or lack of training. |
+| R7 | Budget Overrun | Development or operational costs exceed initial estimations. |
+| R8 | Cloud Service Cost Increase | Unexpected increases in AWS, Azure, or other cloud provider pricing. |
+| R9 | Key Team Member Unavailability | Loss or absence of an important developer, analyst, or stakeholder. |
+| R10 | Legal / Compliance Issues | Failure to comply with data protection laws or software licensing regulations. |
+
+---
+
+# Probability and Impact Matrix
+
+The following matrix places each risk according to its probability and impact level.
+
+| Code | Probability | Impact | Risk Level |
+|------|-------------|--------|------------|
+| R1 | Possible | Critical | Moderate |
+| R2 | Possible | Moderate | Moderate |
+| R3 | Very Probable | Moderate | Moderate |
+| R4 | Possible | Critical | Moderate |
+| R5 | Possible | Catastrophic | High |
+| R6 | Very Probable | Marginal | Low |
+| R7 | Possible | Moderate | Moderate |
+| R8 | Rare | Moderate | Low |
+| R9 | Possible | Moderate | Moderate |
+| R10 | Rare | Critical | Moderate |
+
+### Risk Level Legend
+
+- **Minimal Risk** → Monitor only  
+- **Low Risk** → Preventive actions recommended  
+- **Moderate Risk** → Mitigation plan required  
+- **High Risk** → Immediate mitigation required  
+- **Extreme Risk** → Escalation and contingency plan required  
+
+---
+
+# Risk Mitigation Actions
+
+| Code | Mitigation Strategy |
+|------|---------------------|
+| R1 | Use reliable cloud providers, backups, and monitoring tools. |
+| R2 | Define API contracts and perform integration testing early. |
+| R3 | Use Agile/Scrum planning with sprint monitoring. |
+| R4 | Implement automatic backups and recovery procedures. |
+| R5 | Use authentication, encryption, and security best practices. |
+| R6 | Provide onboarding, documentation, and training. |
+| R7 | Monitor expenses and maintain contingency budget. |
+| R8 | Optimize infrastructure usage and compare providers. |
+| R9 | Cross-train team members and document processes. |
+| R10 | Review compliance requirements and licensing terms. |
+
+---
+
+# RACI Matrix – Risk Management
+
+This RACI matrix defines the level of involvement of project members in risk management activities.
+
+| Risk Management Activity | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Stakeholder | Development Team |
+|--------------------------|--------------------|-------------------|----------------|-------------|------------------|
+| 1. Identify Risks | A | R | C | I | C |
+| 2. Analyze Probability and Impact | C | R | A | I | C |
+| 3. Define Mitigation Plans | C | R | A | I | C |
+| 4. Monitor Risks During Sprints | I | A | R | I | C |
+| 5. Escalate Critical Risks | A | R | C | I | I |
+| 6. Implement Technical Mitigation | I | C | A | I | R |
+| 7. Review and Update Risk Register | C | A | R | I | C |
+
+---
+
+# RACI Legend
+
+- **R (Responsible):** Performs the task  
+- **A (Accountable):** Ultimately accountable for completion  
+- **C (Consulted):** Provides input and expertise  
+- **I (Informed):** Kept updated on progress  
+
+---
+
+**Risk Management Version:** 1.0  
+**Last Updated:** March 2026
