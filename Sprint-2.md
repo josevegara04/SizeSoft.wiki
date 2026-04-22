@@ -1,6 +1,6 @@
-### Bussines Case
+# Bussines Case
 ---
-### Operatión Budget
+## Operatión Budget
 | ITEM | UNIT | UNIT COST (COP) | QUANTITY | SUBTOTAL (COP) |
 |------|------|------------------:|---------:|----------------:|
 | Personnel (developers / analysts / QA) | Person / Month | 2,000,000 | 5 | 10,000,000 |
@@ -12,7 +12,7 @@
 | Deployment / Ops | Service / Month |
 | **TOTAL** |  |  |  | **25,000,000 COP** |
 
-### Fixed Cost
+## Fixed Cost
 
 Fixed costs remain constant regardless of the number of customers or subscriptions.
 
@@ -33,7 +33,7 @@ Fixed costs remain constant regardless of the number of customers or subscriptio
 - **Administrative Costs:** billing, accounting, and management.  
 - **Marketing:** campaigns to acquire and retain customers.  
 
-### Variable Costs
+## Variable Costs
 
 Variable costs increase depending on the number of clients or the level of service usage.
 
@@ -209,7 +209,7 @@ This section identifies the main risks associated with the **development, deploy
 
 ---
 
-# Risk Inventory
+## Risk Inventory
 
 | Code | Risk | Description |
 |------|------|-------------|
@@ -226,7 +226,7 @@ This section identifies the main risks associated with the **development, deploy
 
 ---
 
-# Probability and Impact Matrix
+## Probability and Impact Matrix
 
 The following matrix places each risk according to its probability and impact level.
 
@@ -253,7 +253,7 @@ The following matrix places each risk according to its probability and impact le
 
 ---
 
-# Risk Mitigation Actions
+## Risk Mitigation Actions
 
 | Code | Mitigation Strategy |
 |------|---------------------|
@@ -270,7 +270,7 @@ The following matrix places each risk according to its probability and impact le
 
 ---
 
-# RACI Matrix – Risk Management
+## RACI Matrix – Risk Management
 
 This RACI matrix defines the level of involvement of project members in risk management activities.
 
@@ -286,7 +286,7 @@ This RACI matrix defines the level of involvement of project members in risk man
 
 ---
 
-# RACI Legend
+## RACI Legend
 
 - **R (Responsible):** Performs the task  
 - **A (Accountable):** Ultimately accountable for completion  
@@ -294,6 +294,3 @@ This RACI matrix defines the level of involvement of project members in risk man
 - **I (Informed):** Kept updated on progress  
 
 ---
-
-**Risk Management Version:** 1.0  
-**Last Updated:** March 2026
