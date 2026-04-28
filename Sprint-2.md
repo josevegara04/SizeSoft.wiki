@@ -431,33 +431,31 @@ Ensure the quality, reliability, and correctness of the Maintenance Module throu
 
 ### 2.4 Example Test Cases
 
-#### Example: Machine Registration
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Functionality | Test Type | Justification
+-- | -- | --
+US1 – Maintenance Scheduling (Happy Path): Create a schedule with all valid fields | E2E | Validates the complete flow from the form to the confirmation, including the API call and the appearance of the new record in the list.
+US1 – Maintenance Scheduling (Alternative Flow): Attempt to save with required fields left empty | Scenario | Verifies that the system blocks the save action and displays validation messages without calling the API.
+US2 – Operator Management (Happy Path): Create an operator with valid data | Integration | Confirms that the component builds the correct request body and that the SaveEntity call with Entity 304, Action 1 succeeds, with the record appearing in the search results.
+US2 – Operator Management (Alternative Flow): Attempt to create an operator with a duplicate ID number | Scenario | Verifies that the stored procedure rejects the insertion and that the error message is displayed in the sidebar without creating duplicate records in the database.
+US3 – Delete and Edit Maintenance Activities (Happy Path): Edit an existing maintenance activity | Unit | Tests that the component correctly maps the form fields into the service payload before sending it.
+US3 – Delete and Edit Maintenance Activities (Alternative Flow): Delete an activity with active dependencies | Scenario | Verifies that the dependency guard blocks the deletion and displays the warning modal with the correct dependency count.
+US4 – Create Service Order (Happy Path): Create an order with all valid fields | E2E | Validates the complete flow: form submission, confirmation modal, API call with Entity 303, Action 1, and the new order appearing in the active orders list.
+US4 – Create Service Order (Alternative Flow): Create an order with an expired token | Scenario | Verifies that when the API returns Invalid Token, the system displays a session expired warning and does not save the order.
+US5 – Delete and Edit Maintenance Causes (Happy Path): Delete a cause with no active dependencies | Integration | Confirms that the service call with Action 3 deletes the record and that the local list is updated correctly.
+US5 – Delete and Edit Maintenance Causes (Alternative Flow): Delete a cause that has active schedules | Scenario | Verifies that the component detects dependencies in localStorage and blocks the deletion, showing the informational modal with the correct count.
+US6 – Add and Search Maintenance Activities (Happy Path): Search activities using machine and date filters | Unit | Tests that the computed filteredList returns only the records that match all applied filters simultaneously.
+US6 – Add and Search Maintenance Activities (Alternative Flow): Search with no matching results | Scenario | Verifies that when no records match, the empty state is displayed correctly and no component errors occur.
+US7 – Complete Active Service Order (Happy Path): Complete an order in Pending status | E2E | Validates the complete flow: selecting an active order, confirming the modal, API call with Action 2, status changed to Completed, endDate recorded, and the order moved to history.
+US7 – Complete Active Service Order (Alternative Flow): Attempt to complete an order that is already completed | Scenario | Verifies that the complete button does not appear in the History view and that the status cannot return to Active.
+Cross-Cutting Test: Created operator can be used in a service order | Integration | Verifies that an operator saved with Entity 304 can be retrieved through CodiCons Operar and that its IdOper can be used in a service order without errors.
+Shared Search Modal Pattern: Filter by multiple columns in the modal | Unit | Tests that the filteredResults getter correctly filters by multiple columns simultaneously and that the select event emits the full object to the parent component.
 
-- ✅ Happy Path:
-  - Input valid machine data → machine is successfully stored
-
-- ⚠️ Alternative Path:
-  - Missing required field → system returns validation error
-
----
-
-#### Example: Spare Parts Integration
-
-- ✅ Happy Path:
-  - Spare part exists in inventory → correctly linked to machine
-
-- ⚠️ Alternative Path:
-  - Spare part not available → system shows error or warning
-
----
-
-#### Example: Maintenance Record
-
-- ✅ Happy Path:
-  - Maintenance record created successfully
-
-- ⚠️ Alternative Path:
-  - Invalid cause or missing data → rejected by system
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ---
 
