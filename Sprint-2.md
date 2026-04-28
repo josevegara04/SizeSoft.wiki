@@ -365,12 +365,6 @@ The following tasks represent real user goals within the system:
 
 # Automated Software Testing Strategy — Maintenance Module
 
-The project must have an automated testing strategy that guarantees the quality and proper functioning of the application.
-
-> **Note:** Automated tests do not fully replace manual tests. On the contrary, they complement them and allow manual tests to focus on more human aspects such as usability.
->
-> **Requirement:** All delivered functionalities must be covered by **at least two automated tests** — one covering the *happy path* and one for an *alternative flow*.
-
 ---
 
 ## Scheduling Maintenance
