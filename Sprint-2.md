@@ -363,116 +363,85 @@ The following tasks represent real user goals within the system:
 
 ## 2. Automated Testing Strategy
 
-### 2.1 Objective
+# Automated Software Testing Strategy — Maintenance Module
 
-Ensure the quality, reliability, and correctness of the Maintenance Module through automated tests aligned with system functionalities and user stories.
+The project must have an automated testing strategy that guarantees the quality and proper functioning of the application.
 
----
-
-### 2.2 Testing Principles
-
-- Each functionality must have **at least two automated tests**:
-  - ✅ Happy path
-  - ⚠️ Alternative or edge case
-- Tests must align with acceptance criteria.
-- Automated tests complement (not replace) usability testing.
+> **Note:** Automated tests do not fully replace manual tests. On the contrary, they complement them and allow manual tests to focus on more human aspects such as usability.
+>
+> **Requirement:** All delivered functionalities must be covered by **at least two automated tests** — one covering the *happy path* and one for an *alternative flow*.
 
 ---
 
-### 2.3 Testing Coverage by Functionality
-
-#### 2.3.1 Machine Registration (Master Data)
-
-- **Test Type:** Unit + Integration
-- **Justification:**  
-  Unit tests validate field validation logic. Integration tests ensure correct persistence in the database.
-
----
-
-#### 2.3.2 Vulnerable Parts Management
-
-- **Test Type:** Unit + Scenario
-- **Justification:**  
-  Unit tests validate business rules. Scenario tests validate correct association between machines and parts.
-
----
-
-#### 2.3.3 Spare Parts Management (Integration with Inventory)
-
-- **Test Type:** Integration + E2E
-- **Justification:**  
-  Requires validation of communication between Maintenance and Inventory modules and full workflow validation.
-
----
-
-#### 2.3.4 Maintenance Record (Transactions)
-
-- **Test Type:** Scenario + E2E
-- **Justification:**  
-  Validates real workflows such as failure logging and preventive maintenance execution.
-
----
-
-#### 2.3.5 Maintenance History Query
-
-- **Test Type:** Unit + Golden Test
-- **Justification:**  
-  Ensures consistent data retrieval and correctness of historical records.
-
----
-
-#### 2.3.6 Preventive Maintenance Scheduling
-
-- **Test Type:** Scenario + Performance
-- **Justification:**  
-  Scenario tests validate scheduling logic. Performance tests ensure scalability when handling multiple machines.
-
----
-
-### 2.4 Example Test Cases
-
-## Automated Testing Strategy - Maintenance Module
+## Scheduling Maintenance
 
 | Functionality | Test Type | Justification |
 |---|---|---|
-| Create a maintenance schedule with all valid fields | E2E | Validates the complete flow from the form to the confirmation, including the API call and the appearance of the new record in the list. |
-| Attempt to save with required fields left empty | Scenario | Verifies that the system blocks the save action and displays validation messages without calling the API. |
-| Create an operator with valid data | Integration | Confirms that the component builds the correct request body and that the SaveEntity call with Entity 304, Action 1 succeeds, with the record appearing in the search results. |
-| Attempt to create an operator with a duplicate ID number | Scenario | Verifies that the stored procedure rejects the insertion and that the error message is displayed in the sidebar without creating duplicate records in the database. |
-| Edit an existing maintenance activity | Unit | Tests that the component correctly maps the form fields into the service payload before sending it. |
-| Delete an activity with active dependencies | Scenario | Verifies that the dependency guard blocks the deletion and displays the warning modal with the correct dependency count. |
-| Create a service order with all valid fields | E2E | Validates the complete flow: form submission, confirmation modal, API call with Entity 303, Action 1, and the new order appearing in the active orders list. |
-| Create a service order with an expired token | Scenario | Verifies that when the API returns Invalid Token, the system displays a session expired warning and does not save the order. |
-| Delete a maintenance cause with no active dependencies | Integration | Confirms that the service call with Action 3 deletes the record and that the local list is updated correctly. |
-| Delete a maintenance cause that has active schedules | Scenario | Verifies that the component detects dependencies in localStorage and blocks the deletion, showing the informational modal with the correct count. |
-| Search maintenance activities using machine and date filters | Unit | Tests that the computed filteredList returns only the records that match all applied filters simultaneously. |
-| Search with no matching results | Scenario | Verifies that when no records match, the empty state is displayed correctly and no component errors occur. |
-| Complete a service order in Pending status | E2E | Validates the complete flow: selecting an active order, confirming the modal, API call with Action 2, status changed to Completed, endDate recorded, and the order moved to history. |
-| Attempt to complete an order that is already completed | Scenario | Verifies that the complete button does not appear in the History view and that the status cannot return to Active. |
-| Use a created operator in a service order | Integration | Verifies that an operator saved with Entity 304 can be retrieved through CodiCons Operar and that its IdOper can be used in a service order without errors. |
-| Filter by multiple columns in the shared search modal | Unit | Tests that the filteredResults getter correctly filters by multiple columns simultaneously and that the select event emits the full object to the parent component. |
----
-
-### 2.5 Tools (Suggested)
-
-- Backend: Jest / PyTest / Google Test (depending on stack)
-- Integration: Postman / Supertest
-- E2E: Cypress / Playwright
-- Performance: k6 / JMeter
+| Create a schedule with all valid fields | E2E | Validates the complete flow from the form to the confirmation, including the API call and the appearance of the record in the list. |
+| Attempt to save with required fields empty | Scenarios | Verifies that the system blocks saving and displays validation messages without calling the API. |
 
 ---
 
-### 2.6 Alignment with ERP Architecture
+## Operator Management
 
-The testing strategy follows the ERP modular architecture:
-
-- Master Data → Unit + Integration tests
-- Transactions → Scenario + E2E tests
-- Cross-module features → Integration + E2E
-
-This ensures consistency with the SizeSoft ERP design philosophy.
+| Functionality | Test Type | Justification |
+|---|---|---|
+| Create an operator with valid data | Integration | Confirms that the component builds the correct body and the call to `SaveEntity` with Entity 304, Action 1 returns success and the record appears in the search. |
+| Attempt to create an operator with a duplicate ID number | Scenarios | Verifies that the SP rejects the insertion and the error message reaches the sidebar without duplicating records in the DB. |
 
 ---
+
+## Delete and Modify Maintenance Activities
+
+| Functionality | Test Type | Justification |
+|---|---|---|
+| Edit an existing maintenance activity | Unit | Tests that the component correctly maps the form fields to the service payload before sending it. |
+| Delete an activity with active dependencies | Scenarios | Verifies that the dependency guard blocks the deletion and displays the warning modal with the correct dependency count. |
+
+---
+
+## Create Service Order
+
+| Functionality | Test Type | Justification |
+|---|---|---|
+| Create an order with all valid fields | E2E | Validates the complete flow: form, confirmation modal, API call with Entity 303 Action 1, and appearance in the active orders list. |
+| Create an order with an expired token | Scenarios | Verifies that when the API returns Invalid Token, the system displays a session expired notice and does not save the order. |
+
+---
+
+## Delete and Modify Maintenance Causes
+
+| Functionality | Test Type | Justification |
+|---|---|---|
+| Delete a cause with no active dependencies | Integration | Confirms that the service call with Action 3 deletes the record and the local list updates correctly. |
+| Delete a cause that has active schedules | Scenarios | Verifies that the component detects the dependencies in `localStorage` and blocks the deletion, showing the informational modal with the correct count. |
+
+---
+
+## Add and Search Maintenance Activities
+
+| Functionality | Test Type | Justification |
+|---|---|---|
+| Search activities applying machine and date filters | Unit | Tests that the `filteredList` computed property returns only the records matching the simultaneously applied filters. |
+| Search that returns no results | Scenarios | Verifies that when no record matches, the empty state is displayed correctly and no errors occur in the component. |
+
+---
+
+## Close Active Service Order
+
+| Functionality | Test Type | Justification |
+|---|---|---|
+| Complete an order in Pending status | E2E | Validates the complete flow: select active order, confirm modal, API call with Action 2, status = Completed, `endDate` recorded, and order moved to history. |
+| Attempt to close an already completed order | Scenarios | Verifies that the complete button does not appear in the History view and that the status cannot revert to Active. |
+
+---
+
+## Cross-Cutting Tests
+
+| Functionality | Test Type | Justification |
+|---|---|---|
+| Operator created is usable in a service order | Integration | Verifies that an operator saved with Entity 304 is retrievable via `CodiCons Operar` and its `IdOper` can be entered in the service order without errors. |
+| Search modal filtering by multiple columns | Unit | Tests that the `filteredResults` getter correctly filters by several columns simultaneously and that the `select` event emits the complete object to the parent. |
 
 ## 3. Conclusion
 
