@@ -301,63 +301,55 @@ Defines the **Usability Testing Protocol (planning only)** and the **Automated T
 
 ---
 
-## 1. Usability Testing Protocol (Sprint 3 Planning)
+## Usability Testing Protocol (Sprint 3 Planning)
 
-### 1.1 Objective
-
-To evaluate how easily end users (maintenance technicians, supervisors, and administrators) can interact with the Maintenance Module to perform real operational tasks.
-
----
-
-### 1.2 Target Users
-
-- Maintenance technicians
-- Production supervisors
-- Administrative staff
+###  Objective
+Evaluate the usability of the ERP SizeSoft maintenance module in order to guarantee an effective, efficient, and satisfactory experience for the end users of the client company, identifying navigation, comprehension, and workflow issues before the production launch.
 
 ---
 
-### 1.3 Test Tasks
+## methodology
+Moderated tests will be carried out with five users at the client company's facilities. Each participant will be assigned specific tasks within the ERP SizeSoft maintenance module, and effectiveness, efficiency, and satisfaction metrics will be recorded through direct observation, note-taking, and screen recording.
 
-The following tasks represent real user goals within the system:
-
-- Register a new machine (technical data sheet)
-- Define vulnerable parts of a machine
-- Register spare parts associated with a machine
-- Record a maintenance event (failure or preventive)
-- Consult maintenance history of a machine
-- Verify spare part availability (integration with Inventory)
-- Schedule a preventive maintenance activity
+### equipment and tools
+- 2 computadores con acceso al entorno de pruebas del ERP SizeSoft
+- Cronómetro para medición de tiempos por tarea
+- Software de grabación de pantalla (OBS o similar)
+- Formulario de registro de observaciones (digital o en papel)
+- Cuestionario SUS impreso o en formulario digital
 
 ---
 
-### 1.4 Hypotheses
+## test logistics
+- Place: Client company facilities / To be confirmed with SizeSoft client.
+- Date: To be confirm-Sprint 3
+- Preparation time: Preparation time: 30 minutes before the start of the tests.
+- Start time: To be confirmed with the client.
+- Session duration: Approximately 45–60 minutes per participant.
 
-- Users will be able to register a machine without external assistance.
-- Users will correctly associate spare parts with machines.
-- Users will complete maintenance records without confusion.
-- Users will understand the relationship between maintenance and inventory data.
-- Preventive maintenance scheduling will be intuitive for supervisors.
+---
+
+## Role and responsability
+
+| Role | Responsibility |
+|------|---------------|
+| Moderator (1 student) | Guide the test, read the scenarios and instructions, record observations. |
+| Observers/Timekeepers (2 students) | Take note of errors, times, moments of confusion, and relevant behaviors. |
+| Technical support (1 student) | Ensure the correct functioning of the testing environment and recording. |
+| Coordinator (1 student) | Manage the flow of participants, timing, and session materials. |
+| 5 end users | Participate in the evaluation by executing the assigned tasks. |
 
 ---
 
 ### 1.5 Research Questions
 
-- Are users able to complete tasks without guidance?
-- Do users understand the difference between master data and transactions?
-- Is the navigation between modules (Maintenance ↔ Inventory) clear?
-- Do users make critical errors during task execution?
-- Is the system perceived as efficient and easy to use?
+
 
 ---
 
 ### 1.6 Evaluation Metrics
 
-- Task completion rate (%)
-- Time on task (seconds/minutes)
-- Error rate (number of mistakes per task)
-- User satisfaction (scale 1–5)
-- Number of assists required
+
 
 ---
 
