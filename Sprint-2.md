@@ -363,79 +363,73 @@ The following tasks represent real user goals within the system:
 
 ## 2. Automated Testing Strategy
 
-# Automated Software Testing Strategy — Maintenance Module
 
----
-
-## Scheduling Maintenance
+## US1 — Maintenance Cause Management
 
 | Functionality | Test Type | Justification |
 |---|---|---|
-| Create a schedule with all valid fields | E2E | Validates the complete flow from the form to the confirmation, including the API call and the appearance of the record in the list. |
-| Attempt to save with required fields empty | Scenarios | Verifies that the system blocks saving and displays validation messages without calling the API. |
+| Create a cause with a unique code and valid fields *(happy path)* | Unit | The `saveCausa()` method contains its own duplicate validation logic (case-insensitive over the in-memory array). A unit test verifies that, given an existing array, no record is inserted when `cause_code` already exists, and one is inserted when it is new — without depending on network or UI. |
+| Attempt to create a cause with a duplicate code *(alternative flow)* | Unit | Duplicate validation is centralized in the component (not in the API). A unit test simulates the array with existing records and verifies that `saveCausa()` rejects the insertion and triggers the error notification with the correct text. |
+| Delete a cause with modal confirmation *(happy path)* | Scenarios | The deletion flow has two steps: open the confirmation modal and then confirm. A scenario describes this flow step by step, verifying that the cause disappears from the array only after `confirmDelete()` and not before. |
+| Cancel deletion from the modal *(alternative flow)* | Scenarios | If the user closes the modal without confirming, the record must remain intact. The scenario verifies that on cancel, `deletingId` returns to `null` and the array does not change. |
 
 ---
 
-## Operator Management
+## US2 — Operator Management
 
 | Functionality | Test Type | Justification |
 |---|---|---|
-| Create an operator with valid data | Integration | Confirms that the component builds the correct body and the call to `SaveEntity` with Entity 304, Action 1 returns success and the record appears in the search. |
-| Attempt to create an operator with a duplicate ID number | Scenarios | Verifies that the SP rejects the insertion and the error message reaches the sidebar without duplicating records in the DB. |
+| Create an operator with all required fields *(happy path)* | Integration | `handleOperario(1)` builds the body and calls the HTTP service. An integration test mocks the HTTP service and verifies that the sent body contains `Nombre`, `Apellid`, `Cedula`, `Cargo`, `Entidad=304`, `Accion=1`, and that the response message is logged in `SidebarService`. |
+| Attempt to create an operator without required fields *(alternative flow)* | Unit | The validation in `handleOperario()` is pure logic that checks `nombre` / `apellid` / `cedula` / `cargo` before calling the service. A unit test verifies that if any field is empty, `addLog` receives `'Complete todos los campos obligatorios'` and the service is not invoked. |
+| Delete an operator loaded from the modal *(happy path)* | Integration | The complete flow is: select operator in modal (`onSelectOperario`) → `idOper` is loaded → `handleOperario(2)` sends the body with `IdOper` and `Accion=2`. The test verifies that the deletion body contains only `IdOper` and the authentication fields, with no form data. |
+| Attempt to delete without selecting an operator *(alternative flow)* | Unit | If `idOper === null` and `handleOperario(2)` is called, it must log the warning and not invoke the service. The test verifies this guard in isolation. |
+| Modal filters results by name / ID number / position *(happy path)* | Unit | The `filteredResults` getter applies filters over the in-memory `results` array. A unit test supplies test data and verifies that the multi-column filter returns only the records matching all active filters simultaneously. |
+| Modal with empty API response *(alternative flow)* | Scenarios | If the API returns an empty array or error, the modal must display "No hay operarios registrados" and not throw exceptions. The scenario simulates an empty response and verifies the state of `results` and the absence of errors. |
 
 ---
 
-## Delete and Modify Maintenance Activities
+## US3 — Maintenance Management (Master)
 
 | Functionality | Test Type | Justification |
 |---|---|---|
-| Edit an existing maintenance activity | Unit | Tests that the component correctly maps the form fields to the service payload before sending it. |
-| Delete an activity with active dependencies | Scenarios | Verifies that the dependency guard blocks the deletion and displays the warning modal with the correct dependency count. |
+| Create maintenance with valid fields via API *(happy path)* | Integration | The component builds the body with `Entidad=301` and sends it to `/api/Query/Save`. The test mocks the service and verifies the complete body (including `TipoMant`, `tiempoDias`, `CodiMaqu`) and that the response message reaches the sidebar. |
+| Attempt to save without completing required fields *(alternative flow)* | Unit | The validation uses explicit `null`/`undefined` checks before calling the service. The unit test verifies that with any empty field the warning is triggered and the service is not called. |
+| Load maintenance from modal and edit *(happy path)* | Scenarios | The flow loads modal data into the form (`onSelectMaintenance`) and the user then modifies and saves it. The scenario verifies that the form fields exactly reflect the data of the selected item before saving. |
+| Modal filters maintenance entries by multiple criteria *(alternative flow)* | Unit | `filteredResults` applies up to 6 simultaneous filters. The test verifies that with combined filters (e.g., type + machine code) only records satisfying both conditions appear. |
 
 ---
 
-## Create Service Order
+## US4 — Machine Parts (Machines, Equipment, and Locations)
 
 | Functionality | Test Type | Justification |
 |---|---|---|
-| Create an order with all valid fields | E2E | Validates the complete flow: form, confirmation modal, API call with Entity 303 Action 1, and appearance in the active orders list. |
-| Create an order with an expired token | Scenarios | Verifies that when the API returns Invalid Token, the system displays a session expired notice and does not save the order. |
+| Create a machine part with valid data *(happy path)* | Integration | `handlePart(1)` builds the body with `Entidad=300` and calls the service. The integration test verifies that the body includes `CodiPart`, `NombreParte`, `idTipoParte`, `CodiMaqu`, and that `Accion=1` is present. |
+| Attempt to create a part without `CodiMaqu` or `idTipoPart` *(alternative flow)* | Unit | Validation requires all 4 fields for action 1. The test verifies that without `CodiMaqu` or `idTipoPart`, the warning is logged and the service is not invoked. |
+| Delete a loaded part *(happy path)* | Integration | Deletion only requires `CodiPart` and `CodiMaqu` (`Accion=2`). The test verifies that the deletion body does not include extra fields like `NombreParte` or `idTipoParte`. |
+| Modal search with part code filter *(alternative flow)* | Unit | The modal's `filteredResults` filters by `CodiPart` case-insensitively. The test verifies that with a partial code filter, only results containing it appear. |
 
 ---
 
-## Delete and Modify Maintenance Causes
+## US5 — Service Orders
 
 | Functionality | Test Type | Justification |
 |---|---|---|
-| Delete a cause with no active dependencies | Integration | Confirms that the service call with Action 3 deletes the record and the local list updates correctly. |
-| Delete a cause that has active schedules | Scenarios | Verifies that the component detects the dependencies in `localStorage` and blocks the deletion, showing the informational modal with the correct count. |
+| Create an order with valid spare parts and operators *(happy path)* | E2E | The complete flow involves form, dynamic arrays, cross-validation (spare parts with `cantid > 0`, operators with `id > 0`), and the API call with `Entidad=303`. An E2E test guarantees that the entire integration works end-to-end, including the state update in the sidebar. |
+| Attempt to create an order with a spare part missing quantity *(alternative flow)* | Unit | Spare parts validation uses `.every(r => r.cantid > 0)`. The unit test supplies an array with a spare part of `cantid=0` or `null` and verifies that `handleOrder(1)` does not call the service and logs the correct warning. |
+| State flow: create → activate → pause → finalize *(happy path)* | Scenarios | The state machine updates `idEsta` locally and optimistically after each API call. The scenario verifies the sequence: action 1 (create) → action 7 (activate, `idEsta=2`) → action 4 (pause, `idEsta=3`) → action 6 (finalize, `idEsta=4`), confirming that each transition updates `nombreEstado` correctly. |
+| Attempt action without an order code *(alternative flow)* | Unit | The first guard in `handleOrder()` checks that `codiOrdMaqu` is not empty before any other validation. The test verifies that with an empty field, the `'Ingrese el código de la orden'` warning is logged and no action proceeds. |
+| Load order from modal and view status in banner *(happy path)* | Scenarios | `onSelectOrder()` maps item data to the form including `idEsta` and `nombreEstado`, which control the colored banner and available buttons. The scenario verifies that when selecting an order in state 2 (Active), the Pause, Finalize, and Cancel buttons are shown — and not the Create button. |
+| Dates correctly converted to ISO before sending *(alternative flow)* | Unit | The conversion `new Date(fechaInicio).toISOString()` may produce unexpected results with malformed strings. The test verifies that given a valid `datetime-local` string the conversion produces a correct ISO 8601 value, and that with an empty string `null` is sent without throwing exceptions. |
+| Dynamic arrays of spare parts and operators *(happy path)* | Unit | `addRepuesto()`, `removeRepuesto()`, `addOperario()`, and `removeOperario()` manipulate arrays with a minimum-of-1-element constraint. Unit tests verify that adding increases the array, that removing works correctly, and that the last element of each array cannot be removed. |
 
 ---
 
-## Add and Search Maintenance Activities
+## Cross-Cutting Test — Sidebar Service
 
 | Functionality | Test Type | Justification |
 |---|---|---|
-| Search activities applying machine and date filters | Unit | Tests that the `filteredList` computed property returns only the records matching the simultaneously applied filters. |
-| Search that returns no results | Scenarios | Verifies that when no record matches, the empty state is displayed correctly and no errors occur in the component. |
-
----
-
-## Close Active Service Order
-
-| Functionality | Test Type | Justification |
-|---|---|---|
-| Complete an order in Pending status | E2E | Validates the complete flow: select active order, confirm modal, API call with Action 2, status = Completed, `endDate` recorded, and order moved to history. |
-| Attempt to close an already completed order | Scenarios | Verifies that the complete button does not appear in the History view and that the status cannot revert to Active. |
-
----
-
-## Cross-Cutting Tests
-
-| Functionality | Test Type | Justification |
-|---|---|---|
-| Operator created is usable in a service order | Integration | Verifies that an operator saved with Entity 304 is retrievable via `CodiCons Operar` and its `IdOper` can be entered in the service order without errors. |
-| Search modal filtering by multiple columns | Unit | Tests that the `filteredResults` getter correctly filters by several columns simultaneously and that the `select` event emits the complete object to the parent. |
+| All components log messages to `SidebarService` *(happy path)* | Integration | `SidebarService.addLog()` is the user feedback channel for every operation (success and error). The integration test verifies that after each API call (success and error callback), `addLog` is invoked with a non-empty message, guaranteeing the user always receives feedback. |
+| `SidebarService` accumulates logs correctly *(alternative flow)* | Unit | The service uses `BehaviorSubject` and concatenates messages. The test verifies that multiple `addLog()` calls accumulate messages in order, and that `clearLogs()` clears the state completely without leaving previous messages. |
 
 ## 3. Conclusion
 
