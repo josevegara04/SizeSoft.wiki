@@ -441,7 +441,7 @@ If the maintenance history presents records in an ordered manner, with visible f
 - How frequently do you need to consult the maintenance history of a specific machine?
 - How do you currently report incidents or issues related to production machines?
 
-**Task #2**
+**Task #4**
 - Scenario: The production manager asks you to review the corrective maintenance history of a machine over the last 3 months and, additionally, register in the plant log a failure that occurred today requiring urgent maintenance. 
 - Instruction: Access the maintenance history of the indicated machine, filter by corrective type and last quarter date range, review the operational indicators, and then register a new entry in the plant log indicating the failure and the type of maintenance required.
 
@@ -462,7 +462,7 @@ If the configuration of automatic alerts (preventive, cost overrun, inactivity) 
 - Do you currently receive notifications or alerts related to equipment maintenance? Through what medium?
 - What type of maintenance reports do you generate or consume most frequently in your role?
 
-**Task #2**
+**Task #5**
 - Scenario: The company wants to activate the alert system of the maintenance module. You must configure the advance days for preventive maintenance alerts, set the cost limit for cost overrun alerts, and generate a report of scheduled vs. executed activities for the last month for a specific machine.
 - Instruction: Configure the preventive maintenance and cost overrun alert parameters from the configuration panel. Then generate an activity report filtering by a machine and the last month's range, and export it to Excel.
 
@@ -484,19 +484,36 @@ If the AI chatbot is available as a visible widget in the maintenance module and
 - When you have a doubt about how to use a system at work, what is your first action?
 - Have you ever used a chatbot or virtual assistant in software tools? How was your experience?
 
-**Task #2**
+**Task #6**
 - Scenario: It is your first day using the maintenance module and you have several doubts about how to operate the system. You decide to use the integrated AI assistant to resolve them without needing to call technical support.
 - Instruction: Open the chatbot from the maintenance module and ask it how to create a service order. Then ask a follow-up question about how to add a spare part to a machine. Finally, ask something outside the scope of the module (for example, how to process payroll) to observe how it responds.
 
 **Post-task questions**
-
-
+- Were the chatbot's responses clear and detailed enough to resolve your doubts?
+- Did you find it easy to locate and start a conversation with the AI assistant?
+- How would you rate the usefulness of the chatbot compared to contacting a colleague or technical support?
 
 **Evaluation Criteria**
-
+- 4 out of 5 users resolve their first two questions without resorting to external help.
+- 4 out of 5 users receive a useful response in less than 5 seconds per query.
+- 80% of users indicate that the instructions received were sufficient to complete the consulted action.
 
 ---
 
+## SUS Questionnaire (System Usability Scale)
+At the end of all tasks, each participant will complete the following questionnaire. They must rate each statement on a scale of 1 (Totally disagree) to 5 (Totally agree):
+| # | Statement | Type |
+|---|-----------|------|
+| 1 | I would like to use this module frequently in my work. | Direct |
+| 2 | I found the module unnecessarily complex. | Inverse |
+| 3 | I consider the module easy to use. | Direct |
+| 4 | I needed the help of another person to be able to use the module. | Inverse |
+| 5 | The functionalities of the module were well integrated with each other. | Direct |
+| 6 | I felt that the module had too many inconsistencies. | Inverse |
+| 7 | I learned to use the module quickly. | Direct |
+| 8 | I found the module cumbersome to use. | Inverse |
+| 9 | I felt safe and confident using the module. | Direct |
+| 10 | I needed to learn many new things before being able to use the module. | Inverse |
 
 
 ---
