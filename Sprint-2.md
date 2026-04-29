@@ -364,7 +364,7 @@ The following tasks represent real user goals within the system:
 ## 2. Automated Testing Strategy
 
 
-## US1 — Maintenance Cause Management
+## Maintenance Cause Management
 
 | Functionality | Test Type | Justification |
 |---|---|---|
@@ -375,7 +375,7 @@ The following tasks represent real user goals within the system:
 
 ---
 
-## US2 — Operator Management
+## Operator Management
 
 | Functionality | Test Type | Justification |
 |---|---|---|
@@ -388,7 +388,7 @@ The following tasks represent real user goals within the system:
 
 ---
 
-## US3 — Maintenance Management (Master)
+## Maintenance Management (Master)
 
 | Functionality | Test Type | Justification |
 |---|---|---|
@@ -399,7 +399,7 @@ The following tasks represent real user goals within the system:
 
 ---
 
-## US4 — Machine Parts (Machines, Equipment, and Locations)
+## Machine Parts (Machines, Equipment, and Locations)
 
 | Functionality | Test Type | Justification |
 |---|---|---|
@@ -410,7 +410,7 @@ The following tasks represent real user goals within the system:
 
 ---
 
-## US5 — Service Orders
+## Service Orders
 
 | Functionality | Test Type | Justification |
 |---|---|---|
