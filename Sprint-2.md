@@ -366,7 +366,7 @@ The participants will be real users from the maintenance and production area of 
 The following are the six usability hypotheses corresponding to the epics of the maintenance module, each one with its associated task and research questions.
 
 ### Hypothesis #1: Machine and Parts Catalog Management
-of a machine's parts and spare parts is organized in a clear technical sheet with visible validations, users will be able to complete the registration without errors and in less than 3 minutes, reducing dependency on external documents.
+If the registration and consultation of a machine's parts and spare parts is organized in a clear technical sheet with visible validations, users will be able to complete the registration without errors and in less than 3 minutes, reducing dependency on external documents.
 
 **Previous questions**
 - How do you currently register or consult the parts and spare parts associated with a machine in your work?
@@ -387,12 +387,115 @@ of a machine's parts and spare parts is organized in a clear technical sheet wit
 - 4 out of 5 users complete the task in less than 3 minutes.
 - Less than 2 average errors per user during the task.
 
+### Hypothesis #2: Maintenance Catalog Configuration
+If maintenance causes and activities are created from a configuration module with well-labeled fields and clear validations, users will be able to complete the configuration without external assistance in less than 4 minutes.
+
+**Previous questions**
+- How do you currently classify the causes for which maintenance is performed (preventive, corrective, failure, etc.)?
+- What data do you consider necessary when registering a maintenance activity?
+
+**Task #2**
+- Scenario: The maintenance team needs to structure the system catalog before starting to schedule activities. You must create a maintenance cause and then register an activity associated with it and a specific machine.
+- Instruction: Create a new maintenance cause with name, code, and type. Then register a maintenance activity associating the created cause and an existing machine.
+
+**Post-task questions**
+- Was it clear to you how to create a cause and then link it to a maintenance activity?
+- Did the system adequately inform you when you attempted an invalid action (for example, duplicate code)?
+- Was there any field or form label that caused you confusion?
+
+**Evaluation Criteria**
+
+- 4 out of 5 users create the cause and the activity correctly without assistance.
+- 4 out of 5 users complete the task in less than 4 minutes.
+- 80% of users correctly identify the cause type field (Maintenance / Failure).
+
+### Hypothesis #3: Maintenance Planning and Execution
+If the maintenance scheduling flow, service order creation, and order closing are connected in a linear and visible way, users will be able to execute it from start to finish without getting lost between modules and in less than 5 minutes.
+
+
+**Previous questions**
+- How do you currently schedule and track the maintenance of the machines in your area?
+- Do you use any system or tool to register maintenance work orders?
+
+
+**Task #3**
+- Scenario: The preventive maintenance date for a critical machine is approaching. You must schedule it in the system, create the corresponding service order, assign it to an available operator, and then close the order once the maintenance is finished.
+- Instruction: Schedule a maintenance activity for the indicated date, verify that it appears in the calendar, create a service order from that schedule assigning an operator, and finally mark the order as completed.
+
+**Post-task questions**
+- Did the flow from scheduling the maintenance to closing the order feel logical and continuous?
+- Did you easily find the scheduled maintenance calendar?
+- Was there any step in the process where you did not know how to continue? Which one?
+
+
+**Evaluation Criteria**
+- 4 out of 5 users complete the full flow (schedule → order → close) correctly.
+- 4 out of 5 users complete the task in less than 5 minutes.
+- Less than 3 average wrong clicks per user during the full flow.
+
+
+### Hypothesis #4: Monitoring and Traceability
+If the maintenance history presents records in an ordered manner, with visible filters and highlighted operational indicators, users will be able to find the information they are looking for in less than 2 minutes and register an incident in the plant log without errors.
+
+**Previous questions**
+- How frequently do you need to consult the maintenance history of a specific machine?
+- How do you currently report incidents or issues related to production machines?
+
+**Task #2**
+- Scenario: The production manager asks you to review the corrective maintenance history of a machine over the last 3 months and, additionally, register in the plant log a failure that occurred today requiring urgent maintenance. 
+- Instruction: Access the maintenance history of the indicated machine, filter by corrective type and last quarter date range, review the operational indicators, and then register a new entry in the plant log indicating the failure and the type of maintenance required.
+
+**Post-task questions**
+- Did you find the filters and operational indicators intuitively?
+- Was the plant log form clear regarding what information you needed to enter?
+- Was the information presented in the history sufficient to respond to what was requested?
+
+**Evaluation Criteria**
+- 4 out of 5 users apply the filters correctly and reach the expected results.
+- 4 out of 5 users complete the plant log entry in less than 2 minutes.
+- 80% of users identify the operational indicators without needing to scroll down the page.
+
+### Hypothesis #5: Alerts and Reports
+If the configuration of automatic alerts (preventive, cost overrun, inactivity) and report generation are available from a centralized panel with clear options, users will configure them correctly in less than 3 minutes and generate an exportable report without assistance.
+
+**Previous questions**
+- Do you currently receive notifications or alerts related to equipment maintenance? Through what medium?
+- What type of maintenance reports do you generate or consume most frequently in your role?
+
+**Task #2**
+- Scenario: The company wants to activate the alert system of the maintenance module. You must configure the advance days for preventive maintenance alerts, set the cost limit for cost overrun alerts, and generate a report of scheduled vs. executed activities for the last month for a specific machine.
+- Instruction: Configure the preventive maintenance and cost overrun alert parameters from the configuration panel. Then generate an activity report filtering by a machine and the last month's range, and export it to Excel.
+
+**Post-task questions**
+- Was it easy to find where to configure each type of alert?
+- Did the generated report contain the information you expected and in a comprehensible format?
+- Would you trust these alerts to make maintenance decisions in your area?
+
+**Evaluation Criteria**
+- 4 out of 5 users configure at least two types of alerts correctly.
+- 4 out of 5 users generate and export the report in less than 3 minutes.
+-80% of users state that the exported report was comprehensible without needing additional instructions.
+
+
+### Hypothesis #6: AI Assistant for Maintenance Guidance
+If the AI chatbot is available as a visible widget in the maintenance module and responds in Spanish with step-by-step instructions, users will resolve their doubts about the system without contacting support in less than 2 minutes.
+
+**Previous questions**
+- When you have a doubt about how to use a system at work, what is your first action?
+- Have you ever used a chatbot or virtual assistant in software tools? How was your experience?
+
+**Task #2**
+- Scenario: It is your first day using the maintenance module and you have several doubts about how to operate the system. You decide to use the integrated AI assistant to resolve them without needing to call technical support.
+- Instruction: Open the chatbot from the maintenance module and ask it how to create a service order. Then ask a follow-up question about how to add a spare part to a machine. Finally, ask something outside the scope of the module (for example, how to process payroll) to observe how it responds.
+
+**Post-task questions**
+
+
+
+**Evaluation Criteria**
+
 
 ---
-
----
-
-### 1.6 Evaluation Metrics
 
 
 
