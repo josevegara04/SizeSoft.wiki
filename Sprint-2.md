@@ -303,15 +303,15 @@ Defines the **Usability Testing Protocol (planning only)** and the **Automated T
 
 ## Usability Testing Protocol (Sprint 3 Planning)
 
-###  Objective
+##  Objective
 Evaluate the usability of the ERP SizeSoft maintenance module in order to guarantee an effective, efficient, and satisfactory experience for the end users of the client company, identifying navigation, comprehension, and workflow issues before the production launch.
 
 ---
 
-## methodology
+## Methodology
 Moderated tests will be carried out with five users at the client company's facilities. Each participant will be assigned specific tasks within the ERP SizeSoft maintenance module, and effectiveness, efficiency, and satisfaction metrics will be recorded through direct observation, note-taking, and screen recording.
 
-### equipment and tools
+### Equipment and tools
 - 2 computadores con acceso al entorno de pruebas del ERP SizeSoft
 - Cronómetro para medición de tiempos por tarea
 - Software de grabación de pantalla (OBS o similar)
@@ -320,7 +320,7 @@ Moderated tests will be carried out with five users at the client company's faci
 
 ---
 
-## test logistics
+## Test logistics
 - Place: Client company facilities / To be confirmed with SizeSoft client.
 - Date: To be confirm-Sprint 3
 - Preparation time: Preparation time: 30 minutes before the start of the tests.
@@ -341,9 +341,15 @@ Moderated tests will be carried out with five users at the client company's faci
 
 ---
 
-### 1.5 Research Questions
+## Sample
 
-
+The participants will be real users from the maintenance and production area of the SizeSoft client company. 5 users will be selected with the following profiles:
+| # | Profile | Justification |
+|---|---------|---------------|
+| 1–2 | Maintenance technicians | Primary users of the module; they execute records, service orders, and consult history logs. |
+| 3 | Maintenance manager / Supervisor | Makes decisions based on reports, alerts, and operational indicators of the module. |
+| 4 | Production operator | Interacts with the plant log and maintenance scheduling from their area. |
+| 5 | System administrator / IT | Configures alerts, manages the catalog, and administers the AI assistant. |
 
 ---
 
