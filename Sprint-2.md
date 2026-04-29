@@ -353,12 +353,50 @@ The participants will be real users from the maintenance and production area of 
 
 ---
 
+## Session Activity Flow
+- Equipment preparation: verify access to the testing environment, start recording, and set up materials.
+- User contextualization: explain the purpose of the study and clarify that the system is being evaluated, not the user.
+- Signing of the informed consent form.
+- Session execution: the moderator reads each scenario and instruction; the user performs the tasks while the team observes without interfering. Pre and post-task questions are applied.
+- SUS questionnaire completion after all tasks are finished.
+
+---
+
+## Hypotheses, Tasks and Questions
+The following are the six usability hypotheses corresponding to the epics of the maintenance module, each one with its associated task and research questions.
+
+### Hypothesis #1: Machine and Parts Catalog Management
+of a machine's parts and spare parts is organized in a clear technical sheet with visible validations, users will be able to complete the registration without errors and in less than 3 minutes, reducing dependency on external documents.
+
+**Previous questions**
+- How do you currently register or consult the parts and spare parts associated with a machine in your work?
+- What information do you consider essential when registering a part susceptible to damage in a machine?
+
+**Task #1**
+- Scenario: A new machine has just been added to the production area and you need to register its most vulnerable parts in the system to have a complete technical sheet. Then you must add the available spare parts for that machine.
+- Instruction: Enter the maintenance module, select the assigned machine, register at least one part with a valid name and code, and add a spare part with quantity and minimum stock level.
+
+**Post-task questions**
+- Did you easily find where to register the machine's parts and spare parts?
+- Did the confirmation or error messages clearly indicate the result of each action?
+- Did you have difficulties associating a part or spare part to the machine? Which ones?
+
+**Evaluation Criteria**
+
+- 4 out of 5 users complete the registration of a part and a spare part correctly.
+- 4 out of 5 users complete the task in less than 3 minutes.
+- Less than 2 average errors per user during the task.
+
+
+---
+
+---
+
 ### 1.6 Evaluation Metrics
 
 
 
 ---
-
 ## 2. Automated Testing Strategy
 
 
