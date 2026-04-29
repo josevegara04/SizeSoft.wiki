@@ -431,6 +431,23 @@ The following tasks represent real user goals within the system:
 | All components log messages to `SidebarService` *(happy path)* | Integration | `SidebarService.addLog()` is the user feedback channel for every operation (success and error). The integration test verifies that after each API call (success and error callback), `addLog` is invoked with a non-empty message, guaranteeing the user always receives feedback. |
 | `SidebarService` accumulates logs correctly *(alternative flow)* | Unit | The service uses `BehaviorSubject` and concatenates messages. The test verifies that multiple `addLog()` calls accumulate messages in order, and that `clearLogs()` clears the state completely without leaving previous messages. |
 
+---
+
+## AI Chatbot — ERP Virtual Assistant (`ml_service`)
+
+| Functionality | Test Type | Justification |
+|---|---|---|
+| `POST /chat` endpoint returns a response for a valid message *(happy path)* | Integration | `get_chat_response()` integrates three layers: ChromaDB for retrieving relevant context, conversation history by `session_id`, and a call to GROQ (`llama-3.3-70b`). An integration test mocks the GROQ client and verifies that, given a valid message, the endpoint returns a `ChatResponse` with a non-empty `response` and the same `session_id` sent (or a new one if none was sent). |
+| `POST /chat` generates a new `session_id` if none is provided *(alternative flow)* | Unit | If `ChatRequest.session_id` is `None`, the code generates a UUID with `uuid.uuid4()`. The test verifies that the response includes a `session_id` with a valid UUID format and that it differs across independent calls. |
+| Conversation history is preserved per `session_id` *(happy path)* | Scenarios | `conversation_histories` stores messages in memory per session. The scenario sends two messages with the same `session_id` and verifies that on the second call the history includes the previous message, enabling coherent contextual responses. |
+| Different sessions have independent histories *(alternative flow)* | Unit | Two different `session_id` values must not share history. The test calls `get_chat_response()` with `session_id='A'` and then with `session_id='B'`, and verifies that `conversation_histories['B']` does not contain messages from session A. |
+| `get_relevant_context` returns chunks from the most relevant document *(happy path)* | Integration | `get_relevant_context()` queries ChromaDB with `n_results=3`. The integration test indexes a known test document and verifies that the function returns a non-empty string containing text from the indexed document when queried with a related question. |
+| `get_relevant_context` returns an empty string if the collection has no documents *(alternative flow)* | Unit | If `results["documents"][0]` is empty (collection without data), the function must return an empty string without throwing exceptions. The test mocks `collection.query()` to return `{"documents": [[]]}` and verifies that the result is `""` and that the system prompt is built without errors. |
+| `load_documents` loads and splits `.md` files correctly *(happy path)* | Unit | `load_documents()` reads `.md` files from the `docs/` directory and splits them by double paragraphs (`\n\n`). The test creates a temporary `.md` file with known content and verifies that the result is a list of dicts with the keys `id`, `text`, and `source`, and that the text of each chunk is not empty. |
+| `ingest` skips re-indexing if chunks already exist *(alternative flow)* | Scenarios | `ingest()` checks if IDs already exist in the collection and skips indexing to avoid duplicating data. The scenario calls `ingest()` twice on the same collection and verifies that `collection.add()` is invoked only on the first call, and that the second returns the collection unmodified. |
+| `GET /health` endpoint responds with status `ok` *(happy path)* | Integration | The health endpoint is critical so Docker and the orchestrator can detect whether the service is alive. The test uses FastAPI's `TestClient` and verifies that `GET /health` returns HTTP 200 with body `{"status": "ok"}`. |
+| `POST /chat` with an empty message does not crash the service *(alternative flow)* | Scenarios | An empty message (`""`) is technically valid per the Pydantic model but may cause unexpected behavior in ChromaDB or GROQ. The scenario sends `message=""` and verifies that the endpoint returns HTTP 200 (or 422 if validation is added) without throwing an uncontrolled exception that brings the service down. |
+
 ## 3. Conclusion
 
 This testing strategy ensures:
