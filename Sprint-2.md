@@ -312,12 +312,11 @@ Evaluate the usability of the ERP SizeSoft maintenance module in order to guaran
 Moderated tests will be carried out with five users at the client company's facilities. Each participant will be assigned specific tasks within the ERP SizeSoft maintenance module, and effectiveness, efficiency, and satisfaction metrics will be recorded through direct observation, note-taking, and screen recording.
 
 ### Equipment and tools
-- 2 computadores con acceso al entorno de pruebas del ERP SizeSoft
-- Cronómetro para medición de tiempos por tarea
-- Software de grabación de pantalla (OBS o similar)
-- Formulario de registro de observaciones (digital o en papel)
-- Cuestionario SUS impreso o en formulario digital
-
+- 2 computers with access to the SizeSoft ERP test environment.
+- Stopwatch for task time measurement.
+- Screen recording software (OBS or similar).
+- Observation log form (digital or paper).
+- SUS questionnaire in printed or digital form.
 ---
 
 ## Test logistics
