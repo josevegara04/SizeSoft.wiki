@@ -213,3 +213,160 @@ The system uses three types of notifications. Success notifications confirm that
 **How do I delete an operator who no longer works for the company?** The recommended action is to change their Status to Inactive instead of deleting them, in order to preserve the maintenance history in which they participated.
 
 **Does the application work on mobile phones?** It is optimized for desktop use. It can be used on tablets; on mobile phones, the experience is limited.
+
+# 9. Project Feasibility
+
+## Feasibility Analysis
+
+The feasibility of the **SizeSoft Maintenance Module** is evaluated from two main perspectives: **technical feasibility** and **economic feasibility**, based on the information presented in previous sections.
+
+---
+
+### 9.1 Technical Feasibility
+
+The project is technically viable because:
+
+- The module is developed as part of the existing **SizeSoft ERP architecture**, following the same **Master Data + Transactions structure**, which reduces complexity and development risk.
+- The required technologies (web development, relational databases, APIs, and cloud infrastructure) are **standard, mature, and widely available**.
+- The development team (5 members) has the necessary capabilities to implement:
+  - Backend logic for maintenance processes  
+  - Frontend interfaces for user interaction  
+  - Database design and management  
+  - Integration with existing ERP modules  
+
+Additionally, the use of **cloud services (AWS, Azure, or DigitalOcean)** enables scalable deployment without requiring high upfront infrastructure investment.
+
+---
+
+### 9.2 Development Timeline
+
+The project requires an estimated **4 to 6 months of development**, which is consistent with the scope of building a new ERP module.
+
+| Phase | Duration |
+|------|----------|
+| Requirements Analysis & Design | 3–4 weeks |
+| Core Development | 8–10 weeks |
+| Integration with ERP Modules | 3–4 weeks |
+| Testing & QA | 2–3 weeks |
+| Deployment & Initial Setup | 1–2 weeks |
+
+This timeline is realistic for a **5-member team working under an Agile/Scrum methodology**, allowing iterative delivery and continuous validation.
+
+---
+
+### 9.3 Economic Feasibility
+
+The project is economically viable due to a **balanced cost structure** and **scalable revenue model**, aligned with typical SaaS ERP solutions in Colombia.
+
+---
+
+### 9.4 Cost Structure Justification
+
+#### Fixed Costs (≈ 6,350,000 COP/month)
+
+These costs ensure the system operates continuously, regardless of the number of clients:
+
+- Cloud infrastructure (baseline environment)
+- Core maintenance developer
+- Administrative and operational support
+- Software tools and licenses
+- Office / utilities
+
+These costs are **controlled and relatively low**, reducing financial risk in early stages.
+
+---
+
+#### Variable Costs (per client)
+
+These costs scale proportionally with the number of customers:
+
+| Item | Cost per Client (COP) |
+|------|----------------------:|
+| Cloud Storage / Database Usage | 50,000 |
+| Transactional Infrastructure Usage | 50,000 |
+| **TOTAL VARIABLE COST PER CLIENT** | **100,000 COP** |
+
+This model ensures:
+
+- Costs increase **only when revenue increases**
+- High scalability
+- Strong margin potential as the client base grows
+
+---
+
+### 9.5 Revenue Model
+
+The module generates revenue primarily through a **subscription-based model (SaaS)**.
+
+#### Individual Subscription
+- Price per user: **500,000 COP/month**
+
+#### Multi-User (Enterprise) Subscription
+- Discounted price for companies purchasing multiple users
+- Example:
+  - 5–10 users → **450,000 COP per user/month**
+  - 10+ users → **400,000 COP per user/month**
+
+This model allows:
+
+- Flexibility for small and medium companies  
+- Scalability for larger organizations  
+- Incentives for bulk adoption within client companies  
+
+---
+
+### 9.6 Break-even Perspective
+
+Fixed costs: **6,350,000 COP/month**  
+Average revenue per user (conservative): **450,000 COP/month**  
+Variable cost per user: **100,000 COP/month**  
+
+Contribution margin per user:
+
+→ **450,000 – 100,000 = 350,000 COP**
+
+Break-even point:
+
+→ **6,350,000 / 350,000 ≈ 18 users**
+
+This means:
+
+- The project reaches break-even with approximately **18 active users**
+- If companies purchase multiple users, fewer clients are needed (e.g., 3–5 companies with multiple licenses)
+
+After this point:
+
+- Each additional user generates significant profit margin
+- The model becomes increasingly scalable and sustainable
+
+---
+
+### 9.7 Cost-Benefit Value
+
+For client companies:
+
+- Reduction in machine downtime  
+- Improved preventive maintenance planning  
+- Better control of spare parts and assets  
+- Increased operational efficiency  
+
+For SizeSoft:
+
+- New recurring revenue stream  
+- Expansion of ERP product portfolio  
+- Increased competitiveness in the industrial software market  
+
+---
+
+## Conclusion
+
+Based on the technical and economic analysis, the **SizeSoft Maintenance Module is a viable project**.
+
+- **Technically**, it leverages an existing ERP architecture and proven technologies.  
+- **Economically**, it presents a sustainable model with:
+  - Low fixed costs  
+  - Scalable variable costs  
+  - Flexible pricing strategy  
+  - Achievable break-even point  
+
+Overall, the project demonstrates a **strong balance between investment, operational costs, and revenue potential**, making it a feasible and strategic initiative within the SizeSoft ERP ecosystem.
