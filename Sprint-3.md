@@ -1,217 +1,215 @@
-# Manual de Usuario — SizeSoft
+# User Manual — SizeSoft
 
-**Versión:** Sprint 3 — Producto Final
-**Dirigido a:** Product Owner, jefes de planta, supervisores de mantenimiento, operarios, auditores y administradores del sistema.
-
----
-
-## 1. Introducción
-
-SizeSoft es un ERP orientado a la gestión del mantenimiento industrial. Este manual describe paso a paso el uso del Módulo de Mantenimiento, que comprende la administración de los catálogos base (máquinas, partes, repuestos, operarios, actividades, causas y tipos de mantenimiento) y la operación diaria a través de programaciones, órdenes de servicio, transacciones de mantenimiento y bitácora de planta. El objetivo del manual es servir como referencia única para el cliente final, de modo que cualquier usuario, sin conocimiento técnico previo, pueda iniciar sesión, configurar la información base y operar el ciclo completo de mantenimiento.
-
-### 1.1 Perfiles de usuario
-
-- **Administrador:** configura los maestros (máquinas, partes, repuestos, operarios, actividades, causas, tipos). Es el primer rol que debe usar el sistema.
-- **Supervisor / Jefe de planta:** define las programaciones de mantenimiento, crea y supervisa las órdenes de servicio, asigna actividades y causas a cada mantenimiento.
-- **Operario / Técnico:** consulta las órdenes asignadas, ejecuta las actividades y registra novedades.
-- **Auditor:** consulta la Bitácora de Planta para verificar la trazabilidad de las acciones realizadas en el sistema.
-
-### 1.2 Requisitos técnicos
-
-- Navegador moderno: Google Chrome, Microsoft Edge o Mozilla Firefox en versiones recientes.
-- Conexión a internet estable.
-- Resolución de pantalla recomendada: 1366 × 768 o superior.
-- Cookies habilitadas, dado que la sesión se mantiene mediante una cookie firmada por compañía y usuario.
+**Version:** Sprint 3 — Final Product  
+**Intended for:** Product Owner, plant managers, maintenance supervisors, operators, auditors, and system administrators.
 
 ---
 
-## 2. Acceso al sistema
+## 1. Introduction
 
-### 2.1 Ingreso (Login)
+SizeSoft is an ERP system focused on industrial maintenance management. This manual describes step by step how to use the Maintenance Module, which includes the administration of base catalogs (machines, parts, spare parts, operators, activities, causes, and maintenance types) and daily operation through schedules, service orders, maintenance transactions, and the plant logbook. The purpose of this manual is to serve as a single reference guide for the final client, so that any user, even without prior technical knowledge, can log in, configure the base information, and operate the complete maintenance cycle.
 
-1. Abra el navegador y acceda a la URL del despliegue en la nube. El enlace está publicado en el `README.md` del repositorio y en la Wiki del proyecto.
-2. El sistema lo lleva automáticamente a la pantalla de Login.
-3. Diligencie los campos:
-   - **Compañía:** código de hasta cuatro caracteres asignado a su organización. El sistema lo convierte automáticamente a mayúsculas.
-   - **Usuario:** código de usuario asignado por el administrador. También se acepta el ingreso por código QR; en ese caso el campo se prellena con el prefijo `QRCode=`.
-   - **Clave:** contraseña personal de hasta veinte caracteres.
-   - **Código de seguridad:** solo aparece cuando el usuario tiene sesiones activas o cuando ha habido varios intentos fallidos.
-4. Pulse el botón **Ingresar** o presione **Enter** sobre el campo Clave.
+### 1.1 User Profiles
 
-Si los datos son incorrectos, el sistema muestra el mensaje "Validando sus datos de ingreso, espere por favor..." y a continuación el detalle del error. Tras varios intentos fallidos se solicita un código de seguridad y se inicia un contador regresivo de tres minutos antes de permitir reintentos.
+- **Administrator:** configures the master data (machines, parts, spare parts, operators, activities, causes, and types). This is the first role that must use the system.
+- **Supervisor / Plant Manager:** defines maintenance schedules, creates and supervises service orders, and assigns activities and causes to each maintenance process.
+- **Operator / Technician:** checks assigned orders, performs activities, and records updates or incidents.
+- **Auditor:** reviews the Plant Logbook to verify the traceability of actions performed in the system.
 
-Después de un ingreso exitoso, el sistema valida la vigencia del certificado digital y de la licencia. Si la licencia está vencida, la aplicación cierra la sesión automáticamente y muestra el mensaje correspondiente; en ese caso debe contactar al administrador. Si todo es correcto, el usuario es redirigido al Módulo de Mantenimiento y se muestra por defecto la pantalla Maestros, Máquinas, Equipos y Localidades.
+### 1.2 Technical Requirements
 
-### 2.2 Cerrar sesión
-
-En la barra superior, junto al nombre de usuario, pulse el botón **Salir**. La sesión se cierra y el sistema regresa a la pantalla de Login.
+- Modern browser: Google Chrome, Microsoft Edge, or Mozilla Firefox in recent versions.
+- Stable internet connection.
+- Recommended screen resolution: 1366 × 768 or higher.
+- Cookies enabled, since the session is maintained through a signed cookie by company and user.
 
 ---
 
-## 3. Estructura general de la aplicación
+## 2. System Access
 
-La pantalla principal se divide en tres zonas:
+### 2.1 Login
 
-- **Barra superior (Navbar):** ubicada en la parte alta, contiene el logo, el título "SizeSoft ERP", los menús desplegables **Maestros** y **Transacciones**, el nombre del usuario actual y el botón **Salir**.
-- **Área de trabajo (centro):** ocupa la mayor parte de la pantalla y muestra el formulario o listado correspondiente a la opción seleccionada en el menú.
-- **Panel lateral derecho:** muestra por defecto el historial de mensajes del sistema (notificaciones de guardado, errores, validaciones). Incluye un botón con el signo de interrogación que abre el Asistente IA (chatbot SizeSoft).
+1. Open the browser and access the cloud deployment URL. The link is published in the repository’s `README.md` file and in the project Wiki.
+2. The system automatically redirects you to the Login screen.
+3. Fill in the fields:
+   - **Company:** code of up to four characters assigned to your organization. The system automatically converts it to uppercase.
+   - **User:** user code assigned by the administrator. Login by QR code is also accepted; in that case, the field is prefilled with the prefix `QRCode=`.
+   - **Password:** personal password of up to twenty characters.
+   - **Security Code:** only appears when the user has active sessions or after several failed login attempts.
+4. Click the **Login** button or press **Enter** while in the Password field.
 
-El menú **Maestros** contiene las opciones: Máquinas, Equipos y Localidades; Repuestos; Causas de Mantenimiento; Actividades de Mantenimiento; Mantenimientos; Operarios; y Tipos de Mantenimiento. El menú **Transacciones** contiene: Programación Mantenimientos; Órdenes de Servicio; Mantenimientos (transacción); y Bitácora de Planta.
+If the data is incorrect, the system displays the message `"Validating your login data, please wait..."` followed by the error detail. After several failed attempts, a security code is requested and a three-minute countdown starts before allowing new attempts.
 
----
+After a successful login, the system validates the validity of the digital certificate and the license. If the license has expired, the application automatically logs out and displays the corresponding message; in that case, the administrator must be contacted. If everything is correct, the user is redirected to the Maintenance Module and the default screen displayed is Master Data, Machines, Equipment, and Locations.
 
-## 4. Módulo MAESTROS
+### 2.2 Log Out
 
-Los maestros son los catálogos base de información sobre los que se apoya toda la operación. Antes de empezar a usar las transacciones, el administrador debe completarlos en este orden recomendado: primero Máquinas y Partes, luego Repuestos, después Operarios, después Actividades y Causas, y finalmente las plantillas de Mantenimiento.
-
-### 4.1 Máquinas, Equipos y Localidades (Partes de Máquina)
-
-**Ruta:** Maestros → Máquinas, Equipos y Localidades → Listado de partes
-
-Permite registrar las partes que componen cada máquina, por ejemplo filtros, motores o sensores. Los campos son: Código Parte (por ejemplo `A001`), Código Máquina (por ejemplo `M001`), Tipo Parte (valor numérico) y Nombre Parte (por ejemplo `Filtro de aceite`).
-
-Acciones disponibles: el botón con la lupa abre un modal con el listado de partes existentes para consultarlas o seleccionarlas; el botón **Guardar** crea o actualiza la parte; el botón **Eliminar** borra la parte seleccionada.
-
-Para crear una parte, diligencie los cuatro campos, pulse **Guardar** y verifique el mensaje de confirmación en el panel lateral derecho.
-
-### 4.2 Repuestos
-
-**Ruta:** Maestros → Repuestos
-
-Administra el inventario base de repuestos y los asocia con las partes registradas. Los campos obligatorios son: ID Repuesto (numérico, por ejemplo `9101`), Código Parte (por ejemplo `PM100-ROD-01`) y Cantidad (entero mínimo 1). El campo Nombre Parte es de solo lectura y se carga automáticamente al consultar.
-
-Acciones: el botón **Buscar repuesto**, ubicado en el encabezado, abre el modal con todos los repuestos existentes; el botón **Buscar parte**, junto al campo Código Parte, despliega un selector inline con búsqueda por código o nombre; el botón **Limpiar** vacía el formulario; el botón **Crear Repuesto** es visible cuando se registra uno nuevo; los botones **Guardar Cambios** y **Eliminar** son visibles al editar un repuesto existente, momento en el cual se muestra la etiqueta "Editando #ID".
-
-Flujo recomendado: pulse **Buscar repuesto** si va a editar uno existente, o diligencie los campos si se trata de uno nuevo; use **Buscar parte** para asociarlo a una parte ya registrada; pulse **Crear Repuesto** o **Guardar Cambios**.
-
-### 4.3 Causas de Mantenimiento
-
-**Ruta:** Maestros → Causas de Mantenimiento
-
-Registra los motivos por los cuales se realiza un mantenimiento. Los campos obligatorios son: Código (por ejemplo `CM-001`), Nombre (por ejemplo `Desgaste por uso`) y Tipo, que puede ser `Mantenimiento` o `Falla`.
-
-La pantalla incluye una caja de búsqueda en la parte superior para filtrar las causas existentes por nombre o código, un formulario para registrar o editar una causa, y un sistema de notificaciones en la parte alta de la pantalla que muestra mensajes de éxito o de error y que se puede cerrar con la X.
-
-### 4.4 Actividades de Mantenimiento
-
-**Ruta:** Maestros → Actividades de Mantenimiento
-
-Catálogo de tareas concretas (por ejemplo lubricar, calibrar, cambio de filtro) que más adelante se asignan a un mantenimiento desde la transacción correspondiente. Los campos son: ID actividad (numérico, por ejemplo `1`), Código actividad (por ejemplo `LUBRICARR`), Nombre actividad (por ejemplo `Lubricar componentes`), Descripción (por ejemplo `Aplicar lubricante en piezas móviles`), Tipo Mantenimiento (`Preventivo`, `Correctivo` o `Reactivo`) y Activo (`Activo` o `Inactivo`).
-
-Acciones: el botón **Buscar actividades** en el encabezado abre el modal con las actividades existentes; **Limpiar** restablece el formulario; **Guardar** se utiliza al crear una nueva actividad; **Guardar cambios** y **Eliminar** se muestran al editar una existente.
-
-### 4.5 Mantenimientos (plantillas)
-
-**Ruta:** Maestros → Mantenimientos
-
-Define plantillas de mantenimiento aplicables a una máquina. Estas plantillas se usan en la Programación y en las Órdenes de Servicio. Los campos son: ID mantenimiento (por ejemplo `MT001`), Nombre (por ejemplo `Mantenimiento Preventivo`), Descripción (por ejemplo `Cambio de piezas periódicas`), Código Máquina (por ejemplo `M001`), Tiempo en días (periodicidad recomendada, por ejemplo `30`) y Tipo Mantenimiento (`Preventivo`, `Reactivo` o `Correctivo`).
-
-Acciones: la lupa abre el modal de mantenimientos; **Guardar** registra o actualiza la plantilla; **Eliminar** borra la plantilla.
-
-### 4.6 Operarios
-
-**Ruta:** Maestros → Operarios
-
-Registro del personal técnico autorizado para ejecutar mantenimientos. Los campos obligatorios son Nombre, Apellido, Cédula y Cargo. Los campos opcionales son Especialidad, Teléfono y Email. El campo Estado permite marcar al operario como `Activo` o `Inactivo`.
-
-Acciones: **Buscar operario** abre el listado de operarios existentes; **Limpiar** vacía el formulario; **Guardar** registra o actualiza; **Eliminar** borra el operario. Se recomienda, en lugar de eliminar a un operario que ya no trabaja en la empresa, cambiar su estado a Inactivo para preservar el historial.
-
-### 4.7 Tipos de Mantenimiento
-
-**Ruta:** Maestros → Tipos de Mantenimiento
-
-Catálogo de clasificaciones. En esta versión los tipos se manejan como valores fijos dentro de los formularios de Mantenimientos, Actividades y Órdenes de Servicio, por lo que no se requiere configuración adicional. Los valores disponibles son: Preventivo (mantenimiento planeado, rutinas periódicas), Correctivo (reparación de un fallo identificado) y Reactivo (atención inmediata ante una falla detectada en operación).
+In the top bar, next to the username, click the **Log Out** button. The session closes and the system returns to the Login screen.
 
 ---
 
-## 5. Módulo TRANSACCIONES
+## 3. General Structure of the Application
 
-Las transacciones representan el ciclo operativo diario del mantenimiento. Se ejecutan sobre la información de los maestros previamente configurados.
+The main screen is divided into three areas:
 
-### 5.1 Programación de Mantenimientos
+- **Top Bar (Navbar):** located at the top, it contains the logo, the title `"SizeSoft ERP"`, the dropdown menus **Master Data** and **Transactions**, the current username, and the **Log Out** button.
+- **Workspace (center):** occupies most of the screen and displays the form or list corresponding to the selected menu option.
+- **Right Side Panel:** by default, it displays the system message history (save notifications, errors, validations). It includes a question mark button that opens the AI Assistant (SizeSoft chatbot).
 
-**Ruta:** Transacciones → Programación Mantenimientos
+The **Master Data** menu contains the following options: Machines, Equipment and Locations; Spare Parts; Maintenance Causes; Maintenance Activities; Maintenance; Operators; and Maintenance Types.
 
-Permite crear la agenda de mantenimientos preventivos a partir de las plantillas registradas en el maestro Mantenimientos. Los campos son: ID Programación (se asigna automáticamente al guardar y es de solo lectura), ID Mantenimiento (obligatorio, referencia al maestro), Fecha Inicio (obligatoria, primera ejecución), Frecuencia en días (obligatoria, cada cuánto se repite, por ejemplo `30`), Última Fecha (fecha del último mantenimiento realizado), Próxima Fecha (calculada automáticamente a partir de Fecha Inicio y Frecuencia, de solo lectura) y Estado (`Activo` o `Inactivo`).
-
-Debajo del formulario se muestra un bloque resumen de solo lectura con la información del mantenimiento vinculado: Nombre, Código Máquina, Tipo, Ciclo base y Descripción.
-
-Acciones: el botón **Buscar programación** en el encabezado abre el modal con las programaciones existentes; **Limpiar** vacía el formulario; **Crear Programación** o **Guardar Cambios** según se trate de una nueva o una existente; el botón **Crear orden de servicio**, disponible cuando hay una programación cargada, salta directamente al formulario de Órdenes de Servicio con los datos prellenados; **Eliminar** borra la programación.
-
-Flujo recomendado: diligencie ID Mantenimiento, Fecha Inicio y Frecuencia, verifique la Próxima Fecha calculada por el sistema y pulse **Crear Programación**. Cuando llegue la fecha programada, abra la programación y pulse **Crear orden de servicio** para generar la orden con los datos ya cargados.
-
-### 5.2 Órdenes de Servicio
-
-**Ruta:** Transacciones → Órdenes de Servicio
-
-Es la transacción central del módulo y representa una intervención puntual sobre una máquina. El encabezado contiene: Código Orden (obligatorio, por ejemplo `ORD-001`), Código Máquina (obligatorio, con botón **Buscar máquina** que despliega un selector inline), Fecha Inicio (obligatoria, en formato fecha y hora), Fecha Fin (opcional, en formato fecha y hora), Tipo de Mantenimiento (obligatorio: `Preventivo`, `Correctivo` o `Reactivo`) e ID Mantenimiento (obligatorio, referencia a la plantilla del maestro).
-
-Sobre el formulario aparecen dos banners de contexto: el primero muestra el estado actual de la orden con un color distinto según el estado; el segundo aparece solo cuando la orden proviene de una programación, e indica "Orden basada en la programación #N - Nombre".
-
-La sección Repuestos contiene una tabla con las columnas ID Repuesto, Nombre Repuesto (de solo lectura) y Cantidad. El botón **Agregar repuesto** añade una fila a la tabla; el botón **Buscar** dentro de cada fila despliega un selector inline para filtrar los repuestos por ID o nombre; el botón con la X retira la fila correspondiente. La tabla siempre debe tener al menos una fila.
-
-La sección Operarios contiene la lista de operarios asignados a la orden. El botón **Agregar operario** añade un nuevo slot; el botón **Buscar** despliega un selector inline para localizar operarios por ID o nombre; el botón con la X retira el operario.
-
-Las acciones disponibles cambian según el estado de la orden. Cuando es una orden nueva sin guardar solo aparece el botón **Crear Orden**. En estado Creada (1) están disponibles **Guardar Cambios**, **Activar** y **Eliminar**. En estado Activa (2) aparecen **Pausar**, **Finalizar** y **Cancelar**. En estado Pausada (3) están **Guardar Cambios**, **Activar** y **Cancelar**. En estado Cancelada (5) solo se muestra **Eliminar**. El botón **Limpiar** vacía el formulario para iniciar una nueva orden, y el botón **Buscar orden** en el encabezado abre el modal con las órdenes existentes.
-
-Flujo recomendado: pulse **Buscar orden** si va a modificar una orden existente, o diligencie un código nuevo; use **Buscar máquina** para asociar la máquina; complete los campos del encabezado; agregue los repuestos y operarios necesarios con sus respectivos selectores; pulse **Crear Orden**. Cuando comience la intervención, pulse **Activar**. Si la intervención se interrumpe temporalmente, pulse **Pausar**, y para retomarla, pulse **Activar** nuevamente. Al concluir la intervención, pulse **Finalizar**.
-
-### 5.3 Transacción de Mantenimientos
-
-**Ruta:** Transacciones → Mantenimientos
-
-Permite asignar actividades y causas a un mantenimiento existente, definiendo el detalle operativo de su ejecución. La pantalla se divide en tres bloques.
-
-El primer bloque, Mantenimiento, es de solo lectura. El usuario selecciona el mantenimiento a configurar pulsando el botón **Buscar mantenimiento** en el encabezado, lo cual abre un modal con detalle. Una vez seleccionado, el sistema carga automáticamente el ID, Código Máquina, Tipo de Mantenimiento, Frecuencia Base y Descripción. En la parte superior del bloque aparece una etiqueta "Mantenimiento #ID" que indica la selección activa.
-
-El segundo bloque, Actividades, permite la asignación múltiple de actividades. La tabla contiene las columnas Nombre actividad (con un selector con lupa por fila que abre el modal del maestro Actividades), Código (solo lectura), Orden (numérico, define la secuencia de ejecución), Tiempo en minutos (duración estimada), Obligatoria (checkbox), Tipo (heredado), Descripción (heredada), Activo (etiqueta Sí o No) y la columna de acción para retirar la fila. El botón **Agregar actividad** añade una fila y el contador "N seleccionadas" muestra el total. La tabla debe mantener al menos una fila.
-
-El tercer bloque, Causas, permite la asignación múltiple de causas con un esquema similar. La tabla contiene Nombre causa (con lupa por fila), Código, Tipo, Descripción, Activo y la acción para retirar la fila. El botón **Agregar causa** añade una fila y el contador "N seleccionadas" muestra el total.
-
-Acciones: **Limpiar** restablece toda la pantalla; **Guardar asignación** se utiliza cuando es una asignación nueva, mientras que **Guardar cambios** aparece al editar una asignación existente.
-
-Flujo recomendado: pulse **Buscar mantenimiento** y seleccione el mantenimiento que desea configurar; en la tabla de Actividades agregue tantas filas como sea necesario, escogiendo cada actividad con la lupa y ordenándolas mediante el campo Orden; marque Obligatoria cuando la actividad no pueda omitirse; en la tabla de Causas agregue las causas asociadas; finalmente pulse **Guardar asignación**.
-
-### 5.4 Bitácora de Planta
-
-**Ruta:** Transacciones → Bitácora de Planta
-
-Es una vista de solo lectura que muestra el historial cronológico de acciones ejecutadas por los usuarios del módulo, con fines de auditoría y trazabilidad. La tabla tiene las columnas Fecha (en formato dd/MM/yyyy HH:mm), Código Usuario, Nombre Usuario, Módulo desde el que se ejecutó la acción, Acción (tipo de operación) y Mensaje (detalle de la operación).
-
-El botón **Actualizar**, en la parte superior derecha de la tabla, recarga el listado desde el servidor. Mientras carga, el sistema muestra el mensaje "Cargando bitácora...". Si ocurre un error, este se muestra en línea sobre la tabla. Esta vista debe consultarse periódicamente para revisar quién, cuándo y desde qué módulo ejecutó cada operación crítica.
+The **Transactions** menu contains: Maintenance Scheduling; Service Orders; Maintenance; and Plant Logbook.
 
 ---
 
-## 6. Panel lateral: Mensajes y Asistente IA
+## 4. MASTER DATA Module
 
-El panel lateral derecho cumple dos funciones. Por defecto muestra el historial de mensajes del sistema (operaciones realizadas, errores, validaciones), actualizado en tiempo real. Al pulsar el botón con el signo de interrogación se abre el Asistente IA SizeSoft, un chatbot integrado al cual se le pueden formular preguntas en lenguaje natural (por ejemplo, "¿Cómo creo una orden de servicio?"). El usuario escribe la pregunta en el cuadro de texto inferior, pulsa el botón de envío o la tecla Enter, y el asistente responde con formato Markdown (negrillas, listas, enlaces). Mientras procesa la respuesta se muestra un indicador con tres puntos. El asistente consulta una base de conocimiento del producto y permite resolver dudas operativas sin salir de la aplicación. Para volver a la vista de mensajes basta con pulsar nuevamente el botón con el signo de interrogación.
+Master data refers to the base information catalogs that support the entire operation. Before using transactions, the administrator must complete them in the recommended order: first Machines and Parts, then Spare Parts, then Operators, then Activities and Causes, and finally the Maintenance templates.
+
+### 4.1 Machines, Equipment, and Locations (Machine Parts)
+
+**Path:** Master Data → Machines, Equipment, and Locations → Parts List
+
+This option allows users to register the parts that make up each machine, such as filters, motors, or sensors. The fields are: Part Code (for example `A001`), Machine Code (for example `M001`), Part Type (numeric value), and Part Name (for example `Oil filter`).
+
+Available actions: the magnifying glass button opens a modal with the list of existing parts to consult or select them; the **Save** button creates or updates the part; the **Delete** button deletes the selected part.
+
+To create a part, fill in the four fields, click **Save**, and verify the confirmation message in the right side panel.
+
+### 4.2 Spare Parts
+
+**Path:** Master Data → Spare Parts
+
+This option manages the base spare parts inventory and associates spare parts with registered parts. The required fields are: Spare Part ID (numeric, for example `9101`), Part Code (for example `PM100-ROD-01`), and Quantity (integer with a minimum value of 1). The Part Name field is read-only and is automatically loaded when searched.
+
+Actions: the **Search spare part** button, located in the header, opens the modal with all existing spare parts; the **Search part** button, next to the Part Code field, displays an inline selector with search by code or name; the **Clear** button empties the form; the **Create Spare Part** button is visible when registering a new one; the **Save Changes** and **Delete** buttons are visible when editing an existing spare part, at which point the label `"Editing #ID"` is displayed.
+
+Recommended flow: click **Search spare part** if you are going to edit an existing one, or fill in the fields if it is a new one; use **Search part** to associate it with an already registered part; click **Create Spare Part** or **Save Changes**.
+
+### 4.3 Maintenance Causes
+
+**Path:** Master Data → Maintenance Causes
+
+This option registers the reasons why maintenance is performed. The required fields are: Code (for example `CM-001`), Name (for example `Wear due to use`), and Type, which can be `Maintenance` or `Failure`.
+
+The screen includes a search box at the top to filter existing causes by name or code, a form to register or edit a cause, and a notification system at the top of the screen that displays success or error messages and can be closed with the X.
+
+### 4.4 Maintenance Activities
+
+**Path:** Master Data → Maintenance Activities
+
+Catalog of specific tasks (for example lubricating, calibrating, replacing a filter) that are later assigned to a maintenance process from the corresponding transaction. The fields are: Activity ID (numeric, for example `1`), Activity Code (for example `LUBRICARR`), Activity Name (for example `Lubricate components`), Description (for example `Apply lubricant to moving parts`), Maintenance Type (`Preventive`, `Corrective`, or `Reactive`), and Status (`Active` or `Inactive`).
+
+Actions: the **Search activities** button in the header opens the modal with existing activities; **Clear** resets the form; **Save** is used when creating a new activity; **Save Changes** and **Delete** are displayed when editing an existing activity.
+
+### 4.5 Maintenance (templates)
+
+**Path:** Master Data → Maintenance
+
+This option defines maintenance templates applicable to a machine. These templates are used in Scheduling and in Service Orders. The fields are: Maintenance ID (for example `MT001`), Name (for example `Preventive Maintenance`), Description (for example `Periodic parts replacement`), Machine Code (for example `M001`), Time in days (recommended frequency, for example `30`), and Maintenance Type (`Preventive`, `Reactive`, or `Corrective`).
+
+Actions: the magnifying glass opens the maintenance modal; **Save** registers or updates the template; **Delete** deletes the template.
+
+### 4.6 Operators
+
+**Path:** Master Data → Operators
+
+Registration of the technical personnel authorized to perform maintenance tasks. The required fields are First Name, Last Name, ID Number, and Job Title. The optional fields are Specialty, Phone, and Email. The Status field allows the operator to be marked as `Active` or `Inactive`.
+
+Actions: **Search operator** opens the list of existing operators; **Clear** empties the form; **Save** registers or updates; **Delete** deletes the operator. Instead of deleting an operator who no longer works for the company, it is recommended to change the status to Inactive in order to preserve the historical record.
+
+### 4.7 Maintenance Types
+
+**Path:** Master Data → Maintenance Types
+
+Classification catalog. In this version, types are handled as fixed values within the Maintenance, Activities, and Service Orders forms, so no additional configuration is required. The available values are: Preventive (planned maintenance, periodic routines), Corrective (repair of an identified failure), and Reactive (immediate response to a failure detected during operation).
 
 ---
 
-## 7. Notificaciones y mensajes del sistema
+## 5. TRANSACTIONS Module
 
-El sistema utiliza tres tipos de notificación. Las notificaciones de éxito confirman que una operación se completó correctamente. Las notificaciones de error indican que faltan datos o que ocurrió un problema, y siempre incluyen el detalle del mensaje. Las notificaciones informativas aparecen en el panel lateral derecho y quedan registradas en el historial. Cualquier notificación flotante se cierra con el botón X.
+Transactions represent the daily operational cycle of maintenance. They are executed using the information previously configured in the master data.
+
+### 5.1 Maintenance Scheduling
+
+**Path:** Transactions → Maintenance Scheduling
+
+This option allows users to create the preventive maintenance schedule based on the templates registered in the Maintenance master data. The fields are: Schedule ID (automatically assigned when saving and read-only), Maintenance ID (required, reference to the master data), Start Date (required, first execution), Frequency in days (required, how often it repeats, for example `30`), Last Date (date of the last maintenance performed), Next Date (automatically calculated based on Start Date and Frequency, read-only), and Status (`Active` or `Inactive`).
+
+Below the form, a read-only summary block is displayed with the linked maintenance information: Name, Machine Code, Type, Base Cycle, and Description.
+
+Actions: the **Search schedule** button in the header opens the modal with existing schedules; **Clear** empties the form; **Create Schedule** or **Save Changes** appears depending on whether it is a new or existing schedule; the **Create service order** button, available when a schedule is loaded, takes the user directly to the Service Orders form with prefilled data; **Delete** deletes the schedule.
+
+Recommended flow: fill in Maintenance ID, Start Date, and Frequency, verify the Next Date calculated by the system, and click **Create Schedule**. When the scheduled date arrives, open the schedule and click **Create service order** to generate the order with the data already loaded.
+
+### 5.2 Service Orders
+
+**Path:** Transactions → Service Orders
+
+This is the central transaction of the module and represents a specific intervention on a machine. The header contains: Order Code (required, for example `ORD-001`), Machine Code (required, with a **Search machine** button that displays an inline selector), Start Date (required, in date and time format), End Date (optional, in date and time format), Maintenance Type (required: `Preventive`, `Corrective`, or `Reactive`), and Maintenance ID (required, reference to the master template).
+
+Above the form, two context banners appear: the first displays the current status of the order with a different color depending on the status; the second appears only when the order comes from a schedule and indicates `"Order based on schedule #N - Name"`.
+
+The Spare Parts section contains a table with the columns Spare Part ID, Spare Part Name (read-only), and Quantity. The **Add spare part** button adds a row to the table; the **Search** button inside each row displays an inline selector to filter spare parts by ID or name; the X button removes the corresponding row. The table must always have at least one row.
+
+The Operators section contains the list of operators assigned to the order. The **Add operator** button adds a new slot; the **Search** button displays an inline selector to locate operators by ID or name; the X button removes the operator.
+
+The available actions change depending on the order status. When it is a new unsaved order, only the **Create Order** button appears. In Created status (1), the available actions are **Save Changes**, **Activate**, and **Delete**. In Active status (2), **Pause**, **Finish**, and **Cancel** appear. In Paused status (3), **Save Changes**, **Activate**, and **Cancel** are available. In Cancelled status (5), only **Delete** is displayed. The **Clear** button empties the form to start a new order, and the **Search order** button in the header opens the modal with existing orders.
+
+Recommended flow: click **Search order** if you are going to modify an existing order, or enter a new code; use **Search machine** to associate the machine; complete the header fields; add the required spare parts and operators using their respective selectors; click **Create Order**. When the intervention begins, click **Activate**. If the intervention is temporarily interrupted, click **Pause**, and to resume it, click **Activate** again. When the intervention is completed, click **Finish**.
+
+### 5.3 Maintenance Transaction
+
+**Path:** Transactions → Maintenance
+
+This option allows users to assign activities and causes to an existing maintenance process, defining the operational detail of its execution. The screen is divided into three blocks.
+
+The first block, Maintenance, is read-only. The user selects the maintenance process to configure by clicking the **Search maintenance** button in the header, which opens a modal with details. Once selected, the system automatically loads the ID, Machine Code, Maintenance Type, Base Frequency, and Description. At the top of the block, a label `"Maintenance #ID"` appears, indicating the active selection.
+
+The second block, Activities, allows multiple activity assignments. The table contains the columns Activity Name (with a magnifying glass selector per row that opens the Activities master modal), Code (read-only), Order (numeric, defines the execution sequence), Time in minutes (estimated duration), Mandatory (checkbox), Type (inherited), Description (inherited), Active (Yes or No label), and the action column to remove the row. The **Add activity** button adds a row, and the `"N selected"` counter shows the total. The table must keep at least one row.
+
+The third block, Causes, allows multiple cause assignments with a similar structure. The table contains Cause Name (with a magnifying glass per row), Code, Type, Description, Active, and the action to remove the row. The **Add cause** button adds a row, and the `"N selected"` counter shows the total.
+
+Actions: **Clear** resets the entire screen; **Save assignment** is used when it is a new assignment, while **Save changes** appears when editing an existing assignment.
+
+Recommended flow: click **Search maintenance** and select the maintenance process you want to configure; in the Activities table, add as many rows as necessary, selecting each activity with the magnifying glass and ordering them using the Order field; mark Mandatory when the activity cannot be skipped; in the Causes table, add the associated causes; finally, click **Save assignment**.
+
+### 5.4 Plant Logbook
+
+**Path:** Transactions → Plant Logbook
+
+This is a read-only view that shows the chronological history of actions executed by module users for auditing and traceability purposes. The table has the columns Date (in dd/MM/yyyy HH:mm format), User Code, User Name, Module from which the action was executed, Action (operation type), and Message (operation detail).
+
+The **Refresh** button, located at the top right of the table, reloads the list from the server. While loading, the system displays the message `"Loading logbook..."`. If an error occurs, it is displayed inline above the table. This view should be checked periodically to review who executed each critical operation, when, and from which module.
 
 ---
 
-## 8. Preguntas frecuentes
+## 6. Side Panel: Messages and AI Assistant
 
-**¿Qué pasa si olvido mi contraseña?** Contacte al administrador del sistema. Por seguridad, las claves no son recuperables desde la pantalla de Login.
-
-**Apareció un campo de Código de seguridad, ¿qué hago?** Aparece tras varios intentos fallidos o cuando hay sesiones activas. Solicite el código al administrador y dispone de tres minutos antes de que expire, según indica el contador en pantalla.
-
-**¿Para qué sirve el campo Compañía en el login?** Identifica la empresa dentro del ERP multi-compañía. Use el código de cuatro caracteres asignado a su organización.
-
-**Creé una orden pero quiero cambiar la máquina, ¿puedo hacerlo?** Sí, mientras la orden esté en estado Creada (1) o Pausada (3). Use el botón Buscar máquina para cambiarla y luego pulse Guardar Cambios. Una orden Activa no se debe modificar; primero debe pausarse.
-
-**¿Por qué no aparece un repuesto al crear la orden?** Verifique que el repuesto exista en Maestros, Repuestos y que el ID Repuesto sea correcto. Use el selector inline Buscar para confirmar su existencia.
-
-**Pasé de una programación a Crear Orden de Servicio, ¿se guarda la relación?** Sí. La orden mostrará un banner "Orden basada en la programación #N" y los campos quedarán prellenados automáticamente.
-
-**¿Cómo elimino un operario que ya no trabaja en la empresa?** Lo recomendado es cambiar su Estado a Inactivo en lugar de eliminarlo, para preservar el historial de mantenimientos en los que participó.
-
-**¿La aplicación funciona en celular?** Está optimizada para escritorio. Puede usarse en tabletas; en celulares la experiencia es limitada.
+The right side panel has two functions. By default, it displays the system message history (operations performed, errors, validations), updated in real time. When the question mark button is clicked, the SizeSoft AI Assistant opens, an integrated chatbot where users can ask questions in natural language, for example, `"How do I create a service order?"`. The user writes the question in the lower text box, clicks the send button or presses Enter, and the assistant responds in Markdown format (bold text, lists, links). While processing the response, an indicator with three dots is displayed. The assistant consults a product knowledge base and helps solve operational questions without leaving the application. To return to the message view, simply click the question mark button again.
 
 ---
 
+## 7. System Notifications and Messages
 
+The system uses three types of notifications. Success notifications confirm that an operation was completed correctly. Error notifications indicate that data is missing or that a problem occurred, and they always include the message detail. Informational notifications appear in the right side panel and remain registered in the history. Any floating notification can be closed with the X button.
+
+---
+
+## 8. Frequently Asked Questions
+
+**What happens if I forget my password?** Contact the system administrator. For security reasons, passwords cannot be recovered from the Login screen.
+
+**A Security Code field appeared. What should I do?** It appears after several failed attempts or when there are active sessions. Request the code from the administrator. You have three minutes before it expires, according to the countdown shown on the screen.
+
+**What is the Company field in the login used for?** It identifies the company within the multi-company ERP. Use the four-character code assigned to your organization.
+
+**I created an order but want to change the machine. Can I do it?** Yes, as long as the order is in Created status (1) or Paused status (3). Use the Search machine button to change it and then click Save Changes. An Active order should not be modified; it must be paused first.
+
+**Why does a spare part not appear when creating the order?** Verify that the spare part exists in Master Data, Spare Parts, and that the Spare Part ID is correct. Use the inline Search selector to confirm its existence.
+
+**I went from a schedule to Create Service Order. Is the relationship saved?** Yes. The order will display a banner `"Order based on schedule #N"` and the fields will be prefilled automatically.
+
+**How do I delete an operator who no longer works for the company?** The recommended action is to change their Status to Inactive instead of deleting them, in order to preserve the maintenance history in which they participated.
+
+**Does the application work on mobile phones?** It is optimized for desktop use. It can be used on tablets; on mobile phones, the experience is limited.
