@@ -405,4 +405,16 @@ Results: Both participants found the filters and operational indicators intuitiv
 ### Evidence
 Screen recordings made with OBS Studio, observation forms, and SUS questionnaires are available in the following Drive folder:
 https://drive.google.com/drive/folders/1nyGjVMB9vSxe1h6rlE12lkVAob0J9Yt_?usp=sharing
-### SUS Questionnaire Results
+### SUS(System Usability Scale) Questionnaire Results
+| Question | Sara | Adriana |
+|----------|------|---------|
+| 1. I would like to use this module frequently | 5 | 5 |
+| 2. I found the module unnecessarily complex | 1 | 2 |
+| 3. I consider the module easy to use | 5 | 5 |
+| 4. I needed the help of another person | 3 | 1 |
+| 5. The functionalities were well integrated | 5 | — |
+| 6. I felt too many inconsistencies | 1 | 5 |
+| 7. I learned to use the module quickly | 5 | 5 |
+| 8. I found the module cumbersome | 1 | 1 |
+| 9. I felt safe and confident | 5 | 5 |
+| 10. I needed to learn many new things | 3 | 1 |
