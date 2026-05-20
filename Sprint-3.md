@@ -194,13 +194,7 @@ El sistema utiliza tres tipos de notificación. Las notificaciones de éxito con
 
 ---
 
-## 8. Buenas prácticas
-
-Configure primero los maestros (máquinas y partes, repuestos, operarios, actividades, causas y plantillas de mantenimiento) antes de operar las transacciones. Programe los mantenimientos preventivos y, llegada la fecha, utilice el botón Crear orden de servicio desde la programación para evitar reescribir datos. En la Transacción de Mantenimientos, ordene las actividades con el campo Orden para reflejar la secuencia real de ejecución y marque como obligatorias aquellas que no puedan omitirse. Utilice códigos consistentes en toda la operación; los prefijos `M` para máquinas, `A` para partes, `ORD-` para órdenes, `CM-` para causas y `MT` para mantenimientos facilitan la búsqueda posterior. Finalice las órdenes terminadas para conservar limpio el listado de órdenes activas. Inactive los registros (operarios, programaciones, actividades) en lugar de eliminarlos, para preservar el historial. Consulte periódicamente la Bitácora de Planta para auditar la operación. No comparta su clave, y use siempre el botón Salir al terminar la jornada. Apóyese en el Asistente IA cuando tenga dudas operativas puntuales.
-
----
-
-## 9. Preguntas frecuentes
+## 8. Preguntas frecuentes
 
 **¿Qué pasa si olvido mi contraseña?** Contacte al administrador del sistema. Por seguridad, las claves no son recuperables desde la pantalla de Login.
 
