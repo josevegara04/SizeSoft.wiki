@@ -370,3 +370,39 @@ Based on the technical and economic analysis, the **SizeSoft Maintenance Module 
   - Achievable break-even point  
 
 Overall, the project demonstrates a **strong balance between investment, operational costs, and revenue potential**, making it a feasible and strategic initiative within the SizeSoft ERP ecosystem.
+
+
+
+# Usability Testing — ERP SizeSoft Maintenance Module
+
+### Participants
+Usability tests were conducted with 2 participants representing the profiles defined in the protocol:
+
+- Sara Forero Escobar — Profile: Maintenance Technician
+- Adriana Zapata — Profile: Production Operator
+
+Due to availability and time constraints, the tests were carried out with 2 of the 5 participants originally planned in the Sprint 2 protocol.
+
+### Hypotheses and Tasks Evaluated
+- Hypothesis 1 — Machine and Parts Catalog Management
+If the registration and consultation of a machine's parts and spare parts is organized in a clear technical sheet with visible validations, users will be able to complete the registration without errors and in less than 3 minutes.
+Task: Enter the maintenance module, select the assigned machine, register at least one part with a valid name and code, and add a spare part with quantity and minimum stock level.
+Participants evaluated: Sara Forero Escobar, Adriana Zapata.
+Results: Both participants completed the task without errors. Sara found the functionality without difficulty. Adriana highlighted that the interface is very good, but noted that since it is highly customized, users need to know the codes for each spare part or machine well. Both indicated that confirmation messages were clear and they had no difficulties associating parts or spare parts to the machine.
+
+- Hypothesis 3 — Maintenance Planning and Execution
+If the maintenance scheduling flow, service order creation, and order closing are connected in a linear and visible way, users will be able to execute it from start to finish without getting lost between modules and in less than 5 minutes.
+Task: Schedule a maintenance activity for the indicated date, verify that it appears in the calendar, create a service order assigning an operator, and mark the order as completed.
+Participant evaluated: Sara Forero Escobar.
+Results: The participant completed the full flow without issues. She indicated that the flow from scheduling to closing the order felt logical and continuous, she easily found the maintenance calendar, and there was no step where she did not know how to continue.
+
+- Hypothesis 4 — Monitoring and Traceability
+If the maintenance history presents records in an ordered manner, with visible filters and highlighted operational indicators, users will be able to find the information in less than 2 minutes and register an incident in the plant log without errors.
+Task: Access the maintenance history of a machine, filter by corrective type and last quarter date range, review the operational indicators, and register a new entry in the plant log.
+Participants evaluated: Sara Forero Escobar, Adriana Zapata.
+Results: Both participants found the filters and operational indicators intuitively. Sara commented that she liked the idea of being able to see everything she has done. Adriana confirmed that the plant log form was clear. Both considered that the information presented was sufficient to respond to what was requested.
+
+### Evidence
+Screen recordings made with OBS Studio, observation forms, and SUS questionnaires are available in the following Drive folder:
+https://drive.google.com/drive/folders/1nyGjVMB9vSxe1h6rlE12lkVAob0J9Yt_?usp=sharing
+### SUS Questionnaire Results
