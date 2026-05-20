@@ -418,3 +418,9 @@ https://drive.google.com/drive/folders/1nyGjVMB9vSxe1h6rlE12lkVAob0J9Yt_?usp=sha
 | 8. I found the module cumbersome | 1 | 1 |
 | 9. I felt safe and confident | 5 | 5 |
 | 10. I needed to learn many new things | 3 | 1 |
+
+### Conclusions
+The usability tests yielded positive results for the three hypotheses evaluated. The main findings are:
+- Positive aspects: The module presents an intuitive interface that allowed both participants to complete the tasks without significant errors. The maintenance planning and execution flow was perceived as logical and continuous. Filters, indicators, and the plant log were easy to find and use. Confirmation and error messages were clear for the users.
+- Improvement opportunities: Adriana noted that since the system is highly customized, users need to be familiar with the codes for each spare part or machine. This suggests it could be useful to include search or autocomplete functionalities in the code fields to facilitate registration without the need to memorize codes.
+- 
